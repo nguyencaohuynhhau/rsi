@@ -1,6 +1,6 @@
-# Đại Toàn Thư So Sánh Chỉ Số Trang Bị & 30 Build Mạnh Nhất Phái Tiêu Dao (30 Server TLBB 2007–2026)
+# Đại Toàn Thư So Sánh Chỉ Số Trang Bị & 34 Build Mạnh Nhất Phái Tiêu Dao (34 Server TLBB 2007–2026)
 
-> **Tài liệu chuẩn hóa End-Game** — Trích xuất trực tiếp từ cơ sở dữ liệu cấu hình thực tế (`EquipBase.txt`, `ItemSegValue.txt`, `GreenEquipBase.txt`, `EquipSetAttr.txt`, `GemInfo.txt`, `StandardImpact.txt`, và các bảng hệ thống phụ trợ) của **30 tổ hợp Server & Client** trong [DANH_SACH_SERVER_TLBB.md](file:///e:/games/TLBB/TLBB%20hoixua/docs/DANH_SACH_SERVER_TLBB.md).
+> **Tài liệu chuẩn hóa End-Game** — Trích xuất trực tiếp từ cơ sở dữ liệu cấu hình thực tế (`EquipBase.txt`, `ItemSegValue.txt`, `GreenEquipBase.txt`, `EquipSetAttr.txt`, `GemInfo.txt`, `StandardImpact.txt`, và các bảng hệ thống phụ trợ) của **34 tổ hợp Server & Client** trong [DANH_SACH_SERVER_TLBB.md](file:///e:/games/TLBB/TLBB%20hoixua/docs/DANH_SACH_SERVER_TLBB.md).
 > **Nguyên tắc lọc dữ liệu:** Tuyệt đối **loại bỏ đồ GM/Admin** (`GM`, `Admin`, `Test`, `Vô Địch`, `Hội Viên` +9999), **loại bỏ phôi rác/chưa mở** (`未使用`, `Chưa sử dụng`, `Tân Thủ`), chỉ giữ lại các trang bị End-Game thực tế đạt đỉnh sức mạnh hợp lệ của từng phiên bản.
 
 ---
@@ -65,15 +65,15 @@ Trong mã nguồn TLBB (cả 32-bit lẫn 64-bit), chỉ số của một trang 
 
 ---
 
-## Phần II: Bảng Đại Đối Soát 30 Server TLBB (Phân Nhánh Kiến Trúc, Trần Ngọc & Trần Sức Mạnh Tiêu Dao)
+## Phần II: Bảng Đại Đối Soát 34 Server TLBB (Phân Nhánh Kiến Trúc, Trần Ngọc & Trần Sức Mạnh Tiêu Dao)
 
-Bảng dưới đây tổng hợp toàn bộ **30 Server** theo đúng thứ tự trong [DANH_SACH_SERVER_TLBB.md](file:///e:/games/TLBB/TLBB%20hoixua/docs/DANH_SACH_SERVER_TLBB.md), đối chiếu trực tiếp **Trần Cấp Độ, Trần Ngọc, Hệ Trang Bị Đỉnh Nhất, Tổng Thuộc Tính & Máu Ước Tính Khi Full Build Tiêu Dao**:
+Bảng dưới đây tổng hợp toàn bộ **34 Server** theo đúng thứ tự trong [DANH_SACH_SERVER_TLBB.md](file:///e:/games/TLBB/TLBB%20hoixua/docs/DANH_SACH_SERVER_TLBB.md), đối chiếu trực tiếp **Trần Cấp Độ, Trần Ngọc, Hệ Trang Bị Đỉnh Nhất, Tổng Thuộc Tính & Máu Ước Tính Khi Full Build Tiêu Dao**:
 
 | STT | Tên Server / Nhánh Phiên Bản | Năm | Hệ Phái & Kiến Trúc | Trần Ngọc Hợp Lệ | Bộ Trang Bị Đỉnh Nhất Phái Tiêu Dao (Không tính đồ GM) | Tổng Hỏa+4 Hệ (Ước tính Full Build) | Tổng HP Thực Chiến (Full Build) |
 | :---: | :--- | :---: | :--- | :--- | :--- | :---: | :---: |
 | **01** | **TLBB026_Offline** *(0.26 Nguyên Bản)* | 2006 – 2007 | 9 Phái (32-bit `0.26`) | **Ngọc C9** *(Hỏa +180, Thể +186, Nội +3300; chưa có Giảm kháng)* | **Thần Khí 98 `Quân Thần` / Quạt Chế 100 `Ngoạ Long`** + **Đồ Chế 9x 7 dòng (8★)** *(Lân Mộ / Huyền Thế / Thần Tế)* | ~1.900 – 2.200 *(Nội công ~65.000)* | ~195.000 – 230.000 |
 | **02** | **0.85 Original** *(0858130 Chuẩn)* | 2008 – 2009 | 9 Phái (32-bit `0.85`) | **Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **TK 102 `Đại Tống Quân Sầm`** + **2x `Trùng Lâu Giới` + 2x `Chân·Trùng Lâu Ngọc`** + **Đồ Chế 11x (`Vong Xuyên`, `Khấp Lộ`)** + `Băng Phách` | ~3.200 – 3.600 | ~290.000 – 340.000 |
-| **03** | **TLBB hoixua** *(0.85 Custom)* | 2008 – 2010 | 9 Phái (32-bit `0.85`) | **Ngọc C9 Thuần Tịnh** *(+Siêu Cấp Bảo Thạch nếu mở Event)* | **TK 102 `Phù Sinh` (9★, 10 dòng)** + **Full 10 Món `(Thần) Trùng Lâu` / `Trùng Lâu` (kích Set 184/185)** + `Kim Sí Linh Vũ` + `Ngự Dao Bàn` | ~4.500 – 5.200 | ~450.000 – 550.000 |
+| **03** | **TLBB hoixua** *(0.85 Custom)* | 2008 – 2010 | 9 Phái (32-bit `0.85`) | **Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **TK 102 `Phù Sinh` (9★, 10 dòng)** + **Full 10 Món `(Thần) Trùng Lâu` / `Trùng Lâu` (kích Set 184/185)** + `Kim Sí Linh Vũ` + `Ngự Dao Bàn` | ~4.500 – 5.200 | ~450.000 – 550.000 |
 | **04** | **FullQuest** *(0.85 Chuẩn Nhiệm Vụ)* | 2008 – 2010 | 9 Phái (32-bit `0.85`) | **Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **TK 102 `(Thần) Đại Tống Quân Sầm`** + **Bộ Chế `Tân - ...` (Lv96–102)** + **Trang sức Chế 115 (`Cát Tường Dạ`, `Ưng Tường`)** + `Băng Phách` | ~3.400 – 3.800 | ~300.000 – 350.000 |
 | **05** | **GS-020** *(0.85 Custom Long Văn)* | 2009 – 2010 | 9 Phái (32-bit `0.85`) | **Ngọc Kép C9·C9** *(Giảm kháng +180, Kháng +400)* | **TK 102 `Thái Cổ Phiêu Linh` (16 dòng)** + **Full 10 Món `Chân·Trùng Lâu` (`10556720..39`, 11–16 dòng)** + `Long Văn +9` + `Phi Vũ Tiễn` + `Võ Hồn [Hỏa]` | ~8.500 – 10.500 | ~750.000 – 950.000 |
 | **06** | **69DO** *(69 Dragon Oath)* | 2010 – 2012 | 9/10 Phái (32-bit EN) | **Ngọc Kép C7·C7** *(Giảm kháng +90, Kháng +290)* | **Quạt `Immortal Fan` (Lv119)** + **Full Bộ `[69 Dragon] Legendary (Fire)` (`10223300..26`, 13 dòng)** *(hoặc Bộ `Super Ardor` nếu khóa Lv69)* | ~4.200 – 4.800 | ~480.000 – 580.000 |
@@ -97,16 +97,21 @@ Bảng dưới đây tổng hợp toàn bộ **30 Server** theo đúng thứ t�
 | **24** | **tlbb2.7-vh** *(Hoài Cựu 2.7 VH 24.10)* | 2024 (10/2024) | 9/10 Phái (64-bit `v2.7`) | **Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **TK 102 `Đại Tống Quân Sầm`** + **5 Món `Chân - Trùng Lâu` (9★)** + Đồ Chế 9x–11x + **Bộ 3 Món `Thiên Giám`** | ~3.900 – 4.500 | ~370.000 – 430.000 |
 | **25** | **tlbb-10p-vogioi** *(Hoài Cựu 10P Vô Giới)* | 2024 (10/2024) | 10 Phái (64-bit Vô Giới) | **Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **TK 102 `Đại Tống Quân Sầm`** + **5 Món `Trùng Lâu` 13 Dòng (`Seg=100` Buff: HP +32.221, 4 hệ +110/món)** + `Tịch Diệt` + **Bộ 3 Món `Thiên Giám`** | ~5.400 – 6.200 | ~560.000 – 660.000 |
 | **26** | **tlbb-origin-skyway** *(2010 Origin Skyway)* | 2024 – 2025 | 9 Phái (`0.05.3334`) | **Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **TK 102 `Đại Tống Quân Sầm` / `Ngoạ Long`** + **5 Món `Chân-Trùng Lâu` (`Liên/Ngọc` +83 4 hệ)** + Đồ Chế 9x–11x + **Bộ 3 Món `Thiên Giám`** | ~4.300 – 4.900 | ~385.000 – 445.000 |
-| **27** | **Skynet_bot_ai** *(Hoài Cựu 64-bit Bot AI)* | 2026 (04/11) | 10 Phái (64-bit Custom) | **Ngọc C9 Buff** *(Giảm kháng +220, Thể +300, CX +45)* | **TK `Đại Tống Quân Sầm · Thần Thoại` (16 dòng)** + **Bộ `Chân·Chí Tôn Trùng Lâu` (16 dòng, +326 4 hệ/món)** + `Chí Tôn Đới` (+16% HP) + `Thiên Giám` | ~10.800 – 12.600 | ~850.000 – 1.050.000 |
-| **28** | **Skynet-bot** *(ChangYou 3.72 Bot)* | 2026 (06/11) | 11 Phái (ChangYou `3.72`) | **Ngọc Kép C9·C9** *(Giảm kháng +150, Kháng +350)* | **TK `Phù Sinh` / `Phù Sinh Quan Khích`** + **Mũ `Siêu Cấp Tai Thỏ`** + **6 Món `Chân·Trùng Lâu` + 2 Món `Chân·Giới/Ngọc` (`Seg=100` +105 4 hệ)** + `Tụ Nghĩa Lệnh` | ~10.500 – 12.200 | ~1.180.000 – 1.420.000 |
+| ~~**27**~~ | ~~**Skynet_bot_ai**~~ | — | — | — | Đã xoá 15/11/2026, gộp vào STT 28 (cùng server Skynet, bản chụp 31/10). Hàng 28 dùng số đo của bản này. | — | — |
+| **28** | **Skynet-bot** *(Hoài Cựu 64-bit, server Skynet + Bot AI)* | 2026 (03/11) | 12 Phái theo dữ liệu (64-bit, server Skynet/Lua) | **Ngọc C9 Buff** *(Giảm kháng +220, Thể +300, CX +45)* | **TK `Đại Tống Quân Sầm · Thần Thoại` (16 dòng)** + **Bộ `Chân·Chí Tôn Trùng Lâu` (16 dòng, +326 4 hệ/món)** + `Chí Tôn Đới` (+16% HP) + `Thiên Giám` | ~10.800 – 12.600 | ~850.000 – 1.050.000 |
 | **29** | **Level Up Games** *(Thien Long Origin)* | 2026 (Mới nhất) | 11 Phái (ChangYou `3.72`) | **Ngọc Kép C9·C9** *(Giảm kháng +150, Kháng +350)* | **TK Luyện Hồn `Phù Sinh Quan Khích`** + **Bộ `Chân-Trùng Lâu` Mở Rộng (`10553103..18`, +320 4 hệ)** + `Siêu Cấp Tai Thỏ` + `Tụ Nghĩa Lệnh` (+50% HP) | ~12.500 – 14.800 | ~1.250.000 – 1.550.000 |
 | **30** | **TanThienLong** *(VNG Official 3.71.5720)* | 2025 – 2026 | **15 Môn Phái** (Dual 32/64-bit VNG) | **Ngọc Kép C9-C9 & Thuần Tịnh C9** *(50921309 Hồng Minh Tinh Thạch: Hỏa +350 & Giảm kháng +150; Thuần Tịnh +350; Thể lực C9)* | **TK 9★ `Trường Tuyệt` (`10317043`, +18% HP, +169 Băng/Độc)** + **Full 10 Món `Chân-Trùng Lâu` (`Khôi, Ngoa, Thủ, Giáp, Uyển, Kiên, Đới, Liên, Giới, Ngọc` — Kích 2 Set 182 & 207 + Impact Bạo kích 10%, Sát thương +15%, Miễn CC 5s)** + **`Bí Bảo Trấn Phái` (Slot 23)** + **`Giang Hồ Lệnh` (Slot 20)** + **`Hào Hiệp Ấn` (Slot 21)** + **`Long Văn` (Slot 19)** + **`Thú Cưỡi Đỉnh Cấp` (+51.020 HP, +510 Hỏa)** | ~14.500 – 16.800 | ~1.450.000 – 1.850.000 |
+| **31** | **TLBBV2 (SV 16 phái)** *(Mạn Đà 16 Phái `1.00.41`)* | 2022 – 2026 | **16 Môn Phái** (32-bit, lõi `XYJ`/`Q546528533`) | **Ngọc Kép C9·C9** *(`50921309` Hồng Minh Tinh Thạch: Hỏa +410 & Giảm kháng Hỏa +150; `Huyết Tinh Thạch C9` HP +18.780; `Lam Bảo Thạch C9` +345)* | **TK 102 `Phù Sinh` (`10304427..435`, `Seg=3009`: +20% HP, +178 4 hệ, +45 Giảm kháng 4 hệ)** + **Full 10 Món Trùng Lâu (8 Chân + Kiên Siêu Cấp + Đới thường, `Seg=100` HP +15.023, kích Set 182 & 207)** + **`Long Văn` (`Seg=4150`)** + **`Huyền Vũ Hào Hiệp Ấn-Bát Cực`** + **`Kim Sí Linh Vũ`** | *chưa ước tính* | *chưa ước tính* |
+| **32** | **TLBB PRIVATE 2020** *(Túy Giang Sơn 2020, Tiếng Trung)* | 2020 | **13 Môn Phái** (32-bit, `XYJ`) | **Ngọc Kép C9·C9** *(`红冥晶石·红利` Hỏa +350; `血精石·红利` HP +18.780)* | **Thần Khí 150 `铸造` (`Seg=1150`, Cấp 150)** + **Trùng Lâu `Seg=100` (HP +15.023, Set 182/198/199)** + **Chân·Trùng Lâu `10553103..105`** | *chưa ước tính* | *chưa ước tính* |
+| **33** | **KyUCFPT** *(cliend-sever-2007 - FPT Launcher)* | 2014 – 2021 | **10 Môn Phái** (32-bit) | **Ngọc Kép C9·C9** *(`Hồng Minh Tinh Thạch-Thông Bảo` Hỏa +350; `Huyết Tinh Thạch-Thông Bảo` HP +18.780)* | **Đồ Chế 150 `Cấu Tạo` (`Seg=1150`)** + **`(Thần) Trùng Lâu` 12 món (`Seg=100`, HP +12.520, không Set)** | *chưa ước tính* | *chưa ước tính* |
+| **34** | **HJ 64 Ver3** *(Hoài Cựu 64-bit LL2.7 + Bot Python)* | 2024 – 2026 | 12 Phái theo dữ liệu (64-bit `LL2.7`, bản chụp sau của STT 22) | **Ngọc C9 Thuần Tịnh** *(`GemInfo` trùng md5 STT 22)* | **`Phiến Đúc 140`** + **6 Món `Chí Tôn-Trùng Lâu` (`Seg=116`: HP +14.448, CX +1.422, Né +474)** + Đồ Chế 9x–11x + **Bộ 3 Món `Thiên Giám`** | *chưa ước tính* | *chưa ước tính* |
+| **35** | **3.72 一键端** *(ChangYou 经典 3.72.0683, server từ mã nguồn C++)* | 2026 | 16 Phái theo dữ liệu (64-bit, Linux) | *chưa đo `GemInfo`* (1.209 dòng) | **Thần Khí 9★ `长绝` (`10317043`, `Seg=4151`)** + **19 món `真·重楼` (`Seg=100`)** — như VNG `STT 30` | *chưa ước tính* | *chưa ước tính* |
 
 ---
 
-## Phần III: Chi Tiết 30 Build Mạnh Nhất Phái Tiêu Dao Trên 30 Server (Xếp Theo Thời Gian)
+## Phần III: Chi Tiết 34 Build Mạnh Nhất Phái Tiêu Dao Trên 34 Server (Xếp Theo Thời Gian)
 
-Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, phân đoạn `SegID`, chỉ số giải mã thực tế từ `ItemSegValue.txt`, bộ Ngọc khảm tối ưu và hệ thống phụ trợ của từng server theo đúng thứ tự thời gian phát triển (`STT 01..30`).
+Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, phân đoạn `SegID`, chỉ số giải mã thực tế từ `ItemSegValue.txt`, bộ Ngọc khảm tối ưu và hệ thống phụ trợ của từng server theo đúng thứ tự thời gian phát triển (`STT 01..34`).
 
 ---
 
@@ -147,7 +152,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 02: `0.85 Original` (Phiên bản 0.858130 Chuẩn — Năm 2009)
 
-- **Đường dẫn:** Server `E:\games\TLBB\0.85 Original\tlbb` | Client `E:\games\TLBB\0.85 Original\Client 0858130`
+- **Đường dẫn:** Server `E:\games\TLBB\0.85 Original\TLBB_0858130_Win10_11\tlbb` | Client `E:\games\TLBB\0.85 Original\TLBB_0858130_Win10_11\客户端`
 - **Đặc trưng hệ thống:**
   - Bản `0.85` chuẩn kinh điển (Mừng Tuổi / Truyền Thuyết Ảnh Tử): Mở cấp độ **119**, xuất hiện **Thần Khí 102 (`Đại Tống Quân Sầm`)**, **Ám Khí (`Băng Phách Thần Châm` `10155002`)**, **Đồ Chế 11x–120 (`Vong Xuyên Phiến`, `Khấp Lộ Liên`, `Cát Tường Dạ`, `Ưng Tường Văn Chương`)** và **2 cặp Nhẫn/Phù Trùng Lâu đầu tiên (`Trùng Lâu Giới` `10422016` & `Chân·Trùng Lâu Ngọc` `10423025`)**.
   - **Hệ thống Ngọc C9:** Xuất hiện **Ngọc Thuần Tịnh C9** (`Thuần Tịnh Hồng Tinh Thạch C9` `50902010`: **Hỏa công +220**; `Thuần Tịnh Lục Tinh Thạch C9` `50902012`: **Độc công +220**) và **Ngọc Giảm Kháng C9** (`Lục Minh Thạch C9` `50921002`: **Giảm kháng Hỏa +150**; `50921004`: **Giảm kháng Độc +150**).
@@ -174,11 +179,11 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 03: `TLBB hoixua` (Phiên bản 0.85 Custom — Workspace Hiện Tại)
 
-- **Đường dẫn:** Server `E:\games\TLBB\TLBB hoixua\tlbb` | Client `E:\games\TLBB\TLBB hoixua\Client`
+- **Đường dẫn:** Server `E:\games\TLBB\TLBB hoixua\tlbb` | Client `E:\games\TLBB\TLBB hoixua\CLIENT`
 - **Đặc trưng hệ thống:**
   - Nâng cấp sâu từ nền `0.85`: Tích hợp **Full Bộ 10 Món `Trùng Lâu` (`10553114..10553124`, kích Set 185 `Ma Giới Thần Binh`)** và **Full Bộ 10 Món `(Thần) Trùng Lâu` (`10309101..10309212`, kích Set 184 `Thần Giới Trang Bị`)**, cùng Thần Khí 102 9★ **`Phù Sinh` (`10553170`, 10 dòng)**, **Võ Hồn `Ngự Dao Bàn` (`10308002`)** và **Ám Khí 90 `Kim Sí Linh Vũ` (`10155004`)**.
   - Đặc biệt có thêm dòng Hộ Phù 14 dòng `10223320` (Lv95, 4 hệ +95, Nội công +1.053, Chính xác +1.170, Thể/Trí/Nội +109) cho hướng build thuần thuộc tính.
-  - **Hệ thống Ngọc:** Chuẩn cày cuốc dùng **Ngọc Thuần Tịnh C9** (+220 Hỏa/Độc) & **Lục Minh Thạch C9** (+150 Giảm kháng). Ngoài ra `GemInfo.txt` có định nghĩa dải `Siêu Cấp Bảo Thạch (Cấp 99-99)` (`50920001..50920004`, +20.000 chỉ số) dành cho sự kiện đặc biệt.
+  - **Hệ thống Ngọc:** Chuẩn cày cuốc dùng **Ngọc Thuần Tịnh C9** (+220 Hỏa/Độc) & **Lục Minh Thạch C9** (+150 Giảm kháng). *(Kiểm 19/11/2026: `GemInfo.txt` hiện tại không có dải `Siêu Cấp Bảo Thạch` `50920001..50920004` mà bản ghi trước nêu; ID ngọc lớn nhất là `50921004`, lịch sử git cũng không có.)*
 
 #### Bảng Build 14 Vị Trí Trang Bị Mạnh Nhất — Server 03 (`TLBB hoixua`)
 
@@ -202,7 +207,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 04: `FullQuest` (Phiên bản 0.85 Chuẩn Nhiệm Vụ — Năm 2010)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\FullQuest\GM_Server\tlbb` | Client `E:\games\tlbb_draft\FullQuest\FullQuest`
+- **Đường dẫn:** Server `E:\games\TLBB\FullQuest\TLBB` | Client `E:\games\TLBB\FullQuest\Client`
 - **Đặc trưng hệ thống:**
   - Bản `0.85` giữ nguyên nhịp độ cày nhiệm vụ và phó bản chuẩn: Không phát tràn lan bộ 10 món Trùng Lâu mà tập trung vào **Thần Khí 102 `(Thần) Đại Tống Quân Sầm` (`10304106`)**, dòng trang bị tinh luyện **`Tân - ...` (`10150101..10150122`, Lv96–102, 7 dòng `Seg=197..209`)** và **Đồ Chế 11x (`Seg=285..320`, Lv112–120)**.
   - **Hệ thống Ngọc:** Tối đa **Ngọc C9 Thuần Tịnh** (Hỏa/Độc +220) và **Lục Minh Thạch C9** (Giảm kháng +150).
@@ -228,7 +233,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 05: `GS-020` (Phiên bản 0.85 Custom Trùng Lâu 16 Dòng & Long Văn — Năm 2011)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\GS-020\tlbb` | Client `E:\games\tlbb_draft\GS-020\Client`
+- **Đường dẫn:** Server `E:\games\tlbb_draft\GS-020\020` (máy ảo `.vmdk`) | Client `E:\games\tlbb_draft\GS-020\02-一键客户端-020`
 - **Đặc trưng hệ thống:**
   - Một trong những bản Custom `0.85` hoàn thiện và đồ sộ nhất: Mở rộng toàn bộ trang bị End-Game lên **11–16 dòng thuộc tính**, tích hợp **Long Văn +9 (`10157010`, Slot 10)**, **Ám Khí 120 `Phi Vũ Tiễn` (`10433325`, Slot 17)** và **Võ Hồn chuyên biệt hệ nguyên tố `Võ Hồn [Hỏa]` (`10433321`, Slot 18, Impact `25511`) / `Võ Hồn [Độc]` (`10433320`, Impact `25513`)**.
   - **Hệ thống Ngọc C9 Kép:** Có **`Lục Minh Tinh Thạch (Cấp 9·Cấp 9)` (`50921409`)**: **Kháng Huyền +400 & Giảm kháng Hỏa +150**; **`Lục Minh Thạch (Cấp 9)` (`50921004`)**: **Giảm kháng Hỏa +180**.
@@ -256,7 +261,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 06: `69DO` (69 Dragon Oath — Phiên Bản Quốc Tế PvP 69 & End-Game 2012)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\69DO\tlbb` | Client `E:\games\tlbb_draft\69DO\69DO_Full`
+- **Đường dẫn:** Server `E:\games\TLBB\69DO\tlbb` | Client `E:\games\TLBB\69DO\Client`
 - **Đặc trưng hệ thống:**
   - Server tiếng Anh nổi tiếng *69 Dragon Oath*: Trần ngọc giới hạn ở **Gem Lv7 (`Bright Epidote Lv7-Lv7` `50721414`: Giảm kháng Hỏa +90 & Kháng Huyền +290; `Pure Ruby Lv7`: Hỏa công +160)**.
   - Có **2 mốc Build hoàn chỉnh** trong Database:
@@ -286,7 +291,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 07: `GS-468` (Phiên bản Phục Cổ Đả Kim 10 Phái — Năm 2013)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\GS-468\tlbb` | Client `E:\games\tlbb_draft\GS-468\客户端\天龙八部468复古打金版`
+- **Đường dẫn:** Server `E:\games\tlbb_draft\GS-468\468-GS·游享网-商业服打金复古服-一键服务端` (máy ảo `.vmdk`) | Client `E:\games\tlbb_draft\GS-468\468-GS·游享网-商业服打金复古服-一键客户端`
 - **Đặc trưng hệ thống:**
   - Bản *Phục Cổ Đả Kim* (Cày vàng cổ điển): Sở hữu hệ thống trang bị cực kỳ phong phú gồm **Thần Khí 15 dòng `Thái Cổ Phiêu Linh` (`10354419`)**, **Đồ Chế 130 (10★) `Nhiễm Vận` (`10204028`)**, **Full Bộ `Chân·Trùng Lâu` (`10553103..10553121`, 16 dòng)**, **`Chí Tôn·Trùng Lâu Khôi/Kiên` (`10556006`, `10565172`, 16 dòng)**, bộ 3 trang sức **`Trùng Lâu·Phản / Triệu / Quy` (`10159133..10159135`, 16 dòng)**, đặc biệt ở Slot 18 có **`Kiều Phong Chi Hồn` (`10556005`, Lv105, 9★, 14 dòng)** và Slot 21 có **`Chu Tước Hào Hiệp Ấn·Bát Cực` (`10159024`)**.
   - **Hệ thống Ngọc:** **Ngọc Kép C9·C9** (`Lục Minh Tinh Thạch C9·C9` `50921409`: **Kháng Huyền +350 & Giảm kháng Hỏa +150**).
@@ -315,7 +320,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 08: `winner` (Phiên bản 0.85 Winner — Năm 2013)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\winner\tlbb` | Client `E:\games\tlbb_draft\winner\Client`
+- **Đường dẫn:** Server `E:\games\TLBB\winner\TLBB` | Client `E:\games\TLBB\winner\CLIENT`
 - **Đặc trưng hệ thống:**
   - Nền tảng `0.85` tích hợp trọn bộ **10 món `(Thần) Trùng Lâu` (`10309101..10309212`, Lv80, 9★, 9 dòng, `Seg=100`, kích Set 184 `Thần Giới Trang Bị`)** và **Thần Khí 102 `(Thần) Thái Cổ Phiêu Linh` (`10304425`, Lv102, Nội công CB 1.150)**.
   - **Hệ thống Ngọc:** **Ngọc C9 Thuần Tịnh** (+220 Hỏa/Độc công) và **Lục Minh Thạch C9** (+150 Giảm kháng Hỏa/Độc).
@@ -488,7 +493,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ### Server 13: `TLBB_manda` (Mạn Đà Sơn Trang — Phiên Bản 3.3 Custom 2015)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\TLBB_manda\tlbb` | Client `E:\games\tlbb_draft\TLBB_manda\Client`
+- **Đường dẫn:** Server `E:\games\tlbb_draft\TLBB_manda\TLBB\filetlbb\tlbblãou` | Client `E:\games\tlbb_draft\TLBB_manda\TLBB\Client`
 - **Đặc trưng hệ thống:**
   - Bản `TLBB_manda` có bước đột phá lớn ở bảng `ItemSegValue.txt`: Các món **`Chân·Trùng Lâu` (`10553113..10553121`)** được gán **`Seg=2152` (16 dòng siêu cường)** và bộ 3 trang sức **`Trùng Lâu·Phản / Triệu / Quy` (`10159133..10159135`)** được gán **`Seg=2153` (16 dòng tối thượng)**!
   - Cụ thể ở `Seg=2152`: Mỗi món cộng **HP +23.888, Băng/Hỏa/Huyền/Độc công +260, Giảm kháng 4 hệ +80, Chính xác +25.660, Hội công +140, Cường/Nội/Thể/Trí +600, Thân pháp +320, Tất cả thuộc tính +100**!
@@ -590,7 +595,7 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 - **Đường dẫn:**
   - **STT 16 (`TLBB_hj_ko_pack`):** Server `E:\games\tlbb_draft\TLBB_hj_ko_pack\TLBB\手工端\手工端\tlbb` | Client `E:\games\tlbb_draft\TLBB_hj_ko_pack\TLBB\客户端\怀旧源端客户端`
-  - **STT 17 (`TLBB-HJ`):** Server `E:\games\TLBB\TLBB-HJ\tlbb` | Client `E:\games\TLBB\TLBB-HJ\Client`
+  - **STT 17 (`TLBB-HJ`):** Server `E:\games\TLBB\TLBB-HJ\tlbb-docker` | Client `E:\games\TLBB\TLBB-HJ\TLBB2010Origin`
 - **Đặc trưng hệ thống:**
   - Hai server này chia sẻ chung nền tảng **Hoài Cựu Nguyên Bản 9 Phái (`0.05.3334`)** (STT 16 là bản gốc tiếng Trung XJL7796, STT 17 là bản đã Việt hóa hoàn chỉnh):
   - **Điểm đặc sắc nhất của nhánh Hoài Cựu `0.05.3334`:**
@@ -664,11 +669,11 @@ Dưới đây là hồ sơ chi tiết từng vị trí trang bị, mã Item ID, 
 
 ---
 
-### Server 19 (`tlbb_lee`), Server 20 (`tlbb129`), Server 28 (`Skynet-bot`) & Server 29 (`Level Up Games`) — Hệ ChangYou 3.72 (11 Phái Quỷ Cốc — 2022–2026)
+### Server 19 (`tlbb_lee`), Server 20 (`tlbb129`) & Server 29 (`Level Up Games`) — Hệ ChangYou 3.72 (11 Phái Quỷ Cốc — 2022–2026)
 
-Bốn server **STT 19 (`tlbb_lee`)**, **STT 20 (`tlbb129`)**, **STT 28 (`Skynet-bot`)** và **STT 29 (`Level Up Games`)** đều thuộc đại gia đình **ChangYou 3.72 (11 Phái — có Đường Môn & Quỷ Cốc)** với đầy đủ các hệ thống hiện đại nhất: **Thần Khí Luyện Hồn 102 (`Phù Sinh Quan Khích` `10317041`), Điêu Văn Kép, Tinh Thông Trang Bị, Chân Nguyên Cấp 9, Long Văn, Tụ Nghĩa Lệnh (`10158003`), Hào Hiệp Ấn (`10159024`), Võ Đạo/Thiên Đạo, Con Cái, Thần Đỉnh**.
+Ba server **STT 19 (`tlbb_lee`)**, **STT 20 (`tlbb129`)** và **STT 29 (`Level Up Games`)** đều thuộc đại gia đình **ChangYou 3.72 (11 Phái — có Đường Môn & Quỷ Cốc)** với đầy đủ các hệ thống hiện đại nhất: **Thần Khí Luyện Hồn 102 (`Phù Sinh Quan Khích` `10317041`), Điêu Văn Kép, Tinh Thông Trang Bị, Chân Nguyên Cấp 9, Long Văn, Tụ Nghĩa Lệnh (`10158003`), Hào Hiệp Ấn (`10159024`), Võ Đạo/Thiên Đạo, Con Cái, Thần Đỉnh**.
 
-Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4 server này phân hóa thành 3 biến thể Build End-Game khác nhau rõ rệt**:
+Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **ba server này, cộng với bản lõi 3.72 từng nằm ở thư mục `Skynet-bot\tlbb` (đã xoá 16/11/2026, xem phụ lục sau Server 28), phân hóa thành 3 biến thể Build End-Game khác nhau rõ rệt**:
 
 ---
 
@@ -852,7 +857,7 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4
 
 ### Server 26: `tlbb-origin-skyway` (Phiên bản 2010 Origin Skyway — 2024–2025)
 
-- **Đường dẫn:** Server `E:\games\tlbb_draft\tlbb-origin-skyway\tlbb` | Client `E:\games\tlbb_draft\tlbb-origin-skyway\Client`
+- **Đường dẫn:** Client `E:\games\TLBB\tlbb-origin-skyway\TLBBOrigin` | Server: không có trên đĩa *(bản ghi trước trỏ `tlbb_draft\tlbb-origin-skyway\tlbb`, thư mục đó không còn; số liệu server của mục này chưa kiểm lại được)*
 - **Đặc trưng hệ thống:**
   - Thuộc nhánh **Hoài Cựu `0.05.3334`** (cùng họ với STT 16 & STT 17), nhưng trong `tlbb-origin-skyway`, cây quạt chế 100 **`Ngoạ Long` (`10204010`)** được gán thẳng vào **`Seg=100` (10 dòng: Băng/Hỏa/Huyền/Độc công +83, Ngoại/Nội công +1.106, Chính xác +1.230, Hội công +10, Cường/Nội lực +115, Thể/Trí lực +114, Thân pháp +62, Tất cả +21)** bên cạnh Thần Khí 102 `Đại Tống Quân Sầm` (`10304111`) và Quạt 120 `Vong Xuyên Phiến` (`10204027`).
   - Hai món **`Chân-Trùng Lâu Liên` (`10420089`)** và **`Chân Trùng Lâu Ngọc` (`10423025`)** giữ nguyên cấu trúc **13 dòng (`Seg=100`, +83 cả 4 thuộc tính Băng/Hỏa/Huyền/Độc)**, kết hợp **Bộ 3 Món `Thiên Giám` (`10157000..10157008`)**.
@@ -860,9 +865,10 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4
 
 ---
 
-### Server 27: `Skynet_bot_ai` (Hoài Cựu 64-bit Tích Hợp Bot AI & Chí Tôn Trùng Lâu — 04/11/2026)
+### Server 27 & Server 28: `Skynet-bot` (Hoài Cựu 64-bit, Server Skynet + Bot AI & Chí Tôn Trùng Lâu — 2026)
 
-- **Đường dẫn:** Server `E:\games\TLBB\Skynet_bot_ai\ubuntu` | Client `E:\games\TLBB\Skynet_bot_ai\CLIENT`
+- **Đường dẫn:** Server `E:\games\TLBB\Skynet-bot\ubuntu` (bảng dữ liệu ở `ubuntu\configs`) | Client `E:\games\TLBB\Skynet-bot\CLIENT`
+- **Ghi chú 19/11/2026:** mục này đo trên thư mục `Skynet_bot_ai` (STT 27, bản chụp 31/10 của cùng server Skynet). STT 27 đã gộp vào STT 28 và xoá ngày 15/11. Kiểm lại trên `Skynet-bot\ubuntu\configs\EquipBase.txt`: các ID `10563207`, `10413106`, `10415059`, `10421091`, `10420096`, `10422159`, `10423068`, `10157012` đều còn. Chỉ số từng dòng chưa đo lại.
 - **Đặc trưng hệ thống:**
   - Bản **Hoài Cựu 64-bit Custom AI Bot** (đã đối chiếu chi tiết trong phiên làm việc trước):
   - **Hệ thống Ngọc C9 được Buff vượt trội:**
@@ -874,7 +880,7 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4
     - Phòng cụ: **`Chí Tôn·Trùng Lâu Giáp` (`10413106`, 14 dòng, `Seg=158`)**, **`Chí Tôn·Trùng Lâu Kiên` (`10415059`, 14 dòng, `Seg=158`)**, **`Chí Tôn·Trùng Lâu Đới` (`10421091`, 14 dòng, `Seg=159`, cộng +16% HP tối đa)**!
     - Trang sức công: **`Chân·Chí Tôn Trùng Lâu Liên` (`10420096`)**, **`Chân·Chí Tôn Trùng Lâu Giới` (`10422159`)**, **`Chân·Chí Tôn Trùng Lâu Ngọc` (`10423068`)** — cả 3 đều là **9★, 16 dòng (`Seg=161`)**, mỗi món cộng **HP +18.887, Băng/Hỏa/Huyền/Độc công +326, Chính xác +3.476, Hội công +26, Thể/Trí +210, Thân pháp +124, Tất cả thuộc tính +54**!
 
-#### Bảng Build 16 Vị Trí Trang Bị Mạnh Nhất — Server 27 (`Skynet_bot_ai`)
+#### Bảng Build 16 Vị Trí Trang Bị Mạnh Nhất — Server 28 (`Skynet-bot`, server Skynet)
 
 | Vị trí | Tên trang bị tối ưu | Item ID | Cấp | Sao | Chỉ số cơ bản & Hiệu ứng | Chỉ số dòng thuộc tính (`ItemSegValue` thực tế) |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -893,15 +899,16 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4
 
 ---
 
-### Server 28: `Skynet-bot` (Phiên bản ChangYou 3.72 Tích Hợp Bot — 06/11/2026)
+### Phụ lục Server 28: thư mục `Skynet-bot\tlbb` (Lõi ChangYou 3.72, Đã Xoá 16/11/2026 — Không Phải Server Skynet)
 
-- **Đường dẫn:** Server `E:\games\TLBB\Skynet-bot\tlbb` | Client `E:\games\TLBB\Skynet-bot\CLIENT`
+- **Đường dẫn:** Server ~~`E:\games\TLBB\Skynet-bot\tlbb`~~ *(đã xoá; theo nhật ký repo Skynet-bot, thư mục này trùng 100% `archive/tlbb` của `tlbb129`, binary `Server` trùng md5 với `tlbb129`)*
+- **Ghi chú 19/11/2026:** bản ghi trước coi thư mục này là server của STT 28. Server thật của STT 28 là `ubuntu\` (mục trên). Bảng dưới đây là build của lõi 3.72 cùng họ `STT 20`, giữ lại để tham khảo; trong `ubuntu\configs\EquipBase.txt` không có `10317041` và `10304435`.
 - **Đặc trưng hệ thống:**
   - Cùng kiến trúc **ChangYou 3.72 (11 phái)** với `STT 20 (tlbb129)` nhưng có **điểm nâng cấp cực giá trị ở cặp Nhẫn #2 và Hộ Phù #2**:
     - Trong `Skynet-bot`, hai món **`Chân·Trùng Lâu Giới` (`10422149`)** và **`Chân·Trùng Lâu Ngọc` (`10423025`)** (mã ID nhánh `1042x`) được mở thành **13 dòng (`Seg=100`)**: cộng **HP +12.520, Băng/Hỏa/Huyền/Độc công +105, Chính xác +1.230, Né tránh +410, Hội công +45, Thể lực +114, Trí lực +114, Thân pháp +114, Tất cả thuộc tính +68**!
     - Nhờ vậy, Tiêu Dao ở `Skynet-bot` đeo **1 cặp `Chân·Trùng Lâu Giới / Ngọc` (`10553104` / `10553105`, `Seg=5010`, +8% HP, +215 4 hệ, kích Set 183)** ở ô Nhẫn #1 / Phù #1 VÀ đeo **1 cặp `Chân·Trùng Lâu Giới / Ngọc` (`10422149` / `10423025`, `Seg=100`, +105 4 hệ, +45 Hội công, +68 Tất cả)** ở ô Nhẫn #2 / Phù #2 — **không bị thọt bất kỳ dòng thuộc tính nào ở cả 4 ô Nhẫn/Phù**!
 
-#### Bảng Build 16 Vị Trí Trang Bị Mạnh Nhất — Server 28 (`Skynet-bot`)
+#### Bảng Build 16 Vị Trí Trang Bị Mạnh Nhất — Lõi 3.72 `Skynet-bot\tlbb` (Đã Xoá)
 
 | Vị trí | Tên trang bị tối ưu | Item ID | Cấp | Sao | Chỉ số cơ bản & Hiệu ứng | Chỉ số dòng thuộc tính (`ItemSegValue` thực tế) |
 | :--- | :--- | :---: | :---: | :---: | :--- | :--- |
@@ -936,7 +943,7 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4
 - **Đối chiếu lại 08/11/2026 (giải mã `Config.axp`, 701 bảng):** `Seg=100` = HP 12.520, MP 6.441, Né 410, Hội thủ 10, Thể/Trí 114, Thân 62, Tất cả 21 (**khớp** bảng bên dưới); `Seg=4151` Trường Tuyệt: HP 18%, 4 hệ công 169/dòng, Nội/Ngoại công 1.554, CX 1.960, Hội 17 (**khớp**); Set 182 `Trùng Lâu Thiên Thương` & 207 `Trùng Lâu Thiên Hựu` (3 món mỗi bộ, **khớp**). `Impact` chưa đối chiếu lại. **Không có server** — bảng này là chỉ số của *client* VNG. Ở bản VNG, dải `10553103..118` là ô trống và Set 183/208 mang tên khác (“Hải ngoại tân trình”/“Mai”), nên Set 183/208 của `tlbb129` là phần riêng của 3.72.
 - **Đặc trưng hệ thống:**
   - **Client Chính Thức Bản Quyền VNG (Version `3.71.5720`)**: Hỗ trợ đồng thời cả 2 engine native 32-bit (`Bin\Game.exe`) và 64-bit (`Bin64\Game.exe`), sử dụng bảng mã `CodePage = 1258` (tiếng Việt chuẩn thương mại).
-  - **Bản duy nhất trong toàn bộ 30 Server tích hợp 15 Môn Phái**: Bao gồm 9 phái cổ điển + **Mộ Dung, Đường Môn, Quỷ Cốc, Đào Hoa Đảo, Tuyệt Tình Cốc (`menpai14`), Ác Nhân Cốc (`menpai15`)**.
+  - **Bản duy nhất trong toàn bộ 34 Server tích hợp 15 Môn Phái**: Bao gồm 9 phái cổ điển + **Mộ Dung, Đường Môn, Quỷ Cốc, Đào Hoa Đảo, Tuyệt Tình Cốc (`menpai14`), Ác Nhân Cốc (`menpai15`)**.
   - **Hệ thống Thần Khí 9★ `Trường Tuyệt` (`10317043..051`, Lv102, 9★, `Seg=4151`)**: Bước tiến hóa cao nhất của Thần Binh Hải Vực trên nền VNG, sở hữu **12 dòng chỉ số**: HP tối đa **+18%**, **Băng công +169 & Độc công +169** (hoặc Hỏa công), Nội công **+1.554**, Chính xác **+1.960**, Hội công **+17**, Thể lực **+114**, Thân pháp **+62**, Tất cả thuộc tính **+21**.
   - **Trọn bộ 43 ID Trùng Lâu VNG Full 10 Vị Trí Kèm Hiệu Ứng Impact Cực Mạnh**: Toàn bộ trang bị giữ chuẩn 9 dòng `Seg=100` (`HP +12.520, Thể/Trí +114, Thân +62, Tất cả +21`) nhưng gắn kèm các bùa chú Impact đặc quyền không server lậu nào có (Chân-Khôi: **+10% Bạo kích**, Chân-Ngoa: **3% x5 Bạo kích**, Chân-Thủ: **+15% Sát thương**, Chân-Giáp: **+10% HP**, Chân-Uyển: **+10% Chính xác**, Chân-Đai: **Giải trừ khống chế & miễn dịch 5s**, Chân-Kiên: **Giảm 10–15% sát thương**).
   - **Đầy đủ 6 ô Phụ Kiện VNG Thương Mại**: **Bí Bảo Trấn Phái (Slot 23)** `Phạn Linh Châu-Ngũ Hành`, **Hào Hiệp Ấn (Slot 21)** `Thanh Long Hào Hiệp Ấn`, **Bang Hội Lệnh Bài (Slot 20)** `Giang Hồ Lệnh`, **Long Văn (Slot 19)**, **Võ Hồn (Slot 18)** `Lưu Ly Diệm`, **Ám Khí (Slot 17)** `Phi Hoàng Thạch`, cùng dàn **Thú Cưỡi Đỉnh Cấp / Thượng Cổ Thần Thú (`Seg=2207..2213`)** cộng tới **+51.020 HP & +510 Thuộc tính**.
@@ -966,14 +973,86 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **4
 
 ---
 
-## Phần IV: Bảng Đối Chiếu Các Hệ Thống Phụ Trợ Gia Tăng Sức Mạnh Trên 30 Server
+### Server 31: `TLBBV2 — SV 16 phái` (Mạn Đà 16 Môn Phái — 2022–2026)
 
-Ngoài 12–21 món trang bị mặc trực tiếp trên người, sức mạnh tổng thể (Max Power) của nhân vật **Tiêu Dao** còn được quyết định bởi **12 Hệ thống Phụ trợ** dưới đây. Bảng này tổng hợp chính xác sự hiện diện và trần sức mạnh của từng hệ thống trên 30 Server (theo STT thời gian mới `01..30`):
+- **Đường dẫn:** Client `E:\games\TLBB\Client - SV 16phai1\TLBBV2` | Server `E:\games\TLBB\Client - SV 16phai1\TLBBV2\Server\tlbb`
+- **Nguồn số liệu (đo 14/11/2026):** `Public/Config/EquipBase.txt` (12.949 dòng), `ItemSegValue.txt`, `EquipSetAttr.txt`, `GemInfo.txt` (2.693 dòng) của server. Giá trị dòng là **trần của `Seg`** (giá trị lớn nhất có thể ra), chưa phải đồ thật trong DB. Chưa vào game kiểm tra, chưa đối chiếu `Impact`.
+- **Đặc trưng hệ thống:**
+  - **16 môn phái** (nhiều nhất trong 34 bản): 9 cổ điển + Mộ Dung, Đường Môn, Quỷ Cốc, Đào Hoa Đảo, Tuyệt Tình Cốc, **Mạn Đà**, **Ác Nhân Cốc**; MaxLv **255**, trang bị cao nhất cấp 150 (`Đao Phủ / Thương Bổng Cấp 150`, `Seg=1150`).
+  - Trùng Lâu full 10 vị trí, `Seg=100` mạnh hơn bản VNG (`HP +15.023`, `Tất cả +24` so với `+12.520` / `+21`), kích **Set 182 `Thiên Thương`** (Chân Liên/Giới/Ngọc + Kiên Siêu Cấp) và **Set 207 `Thiên Hựu`** (5 món Chân Uyển/Giáp/Khôi/Thủ/Ngoa).
+  - Ô **Slot 19 `Vũ Khí Huyễn Sắc`** (vũ khí ngoại hình mang `Seg=3009`), Long Văn ở Slot 18, Hào Hiệp Ấn Slot 21, Ám Khí Slot 17.
 
-| Hệ thống Phụ trợ | Nhóm Cổ Điển 0.26 (`STT 01`) | Nhóm 0.85 Chuẩn & Custom (`STT 02, 03, 04, 08`) | Nhóm Custom Siêu Cấp & 3.0–3.78 (`STT 05, 06, 07, 09, 10, 11, 12, 13, 14, 15, 18`) | Nhóm Hoài Cựu 9P/10P 32 & 64-bit (`STT 16, 17, 22..27`) | Nhóm ChangYou 3.72 & 14 Phái Hiện Đại (`STT 19, 20, 21, 28, 29`) |
+#### Bảng Build 16 Vị Trí Trang Bị Mạnh Nhất — Server 31 (`TLBBV2 — SV 16 phái`)
+
+| Vị trí | Tên trang bị tối ưu | Item ID | Cấp | Chỉ số cơ bản | Chỉ số dòng thuộc tính (trần `ItemSegValue`) |
+| :--- | :--- | :---: | :---: | :--- | :--- |
+| **1. Vũ khí** | **Phù Sinh** (Phiến, Thần Khí 102) *(hoặc `Thái Cổ Phiêu Linh` `10304417..425`, cùng `Seg=3009`)* | `10304427..435` | 102 | Nội công CB **1.150** \| Impact `9556..9558` | **`Seg=3009`:** HP **+21.196**, HP **+20%**, MP **+10.898**, **Băng/Hỏa/Huyền/Độc công +178**, **Giảm kháng 4 hệ +45**, Ngoại/Nội công **+1.236**, Ngoại/Nội thủ **+1.864**, CX **+1.892**, Né **+698**, Hội **+14**, Lực/Linh/Thể/Định **+182**, Thân **+136**, Hội thủ **+44**, Tất cả **+33** |
+| **2. Mão** | **Chân-Trùng Lâu Khôi** | `10553113` | 50 | Ngoại/Nội thủ CB **330** | **9 dòng `Seg=100` (Set 207):** HP **+15.023**, Ngoại/Nội thủ **+1.101**, Né **+491**, Thể/Định **+136**, Thân **+74**, Hội thủ **+8**, Tất cả **+24** |
+| **3. Y phục** | **Chân-Trùng Lâu Giáp** | `10553111` | 50 | Ngoại/Nội thủ CB **880** | **9 dòng `Seg=100` (Set 207):** như Mão |
+| **4. Hộ kiên** | **Trùng Lâu Kiên Siêu Cấp** | `10553109` | 50 | — | **9 dòng `Seg=100` (Set 182)** |
+| **5. Hộ uyển** | **Chân-Trùng Lâu Uyển** | `10553106` | 50 | CX CB **820** | **9 dòng `Seg=100` (Set 207):** HP **+15.023**, **Ngoại/Nội công +1.106**, CX **+3.201**, Hội **+13**, Thể/Định **+136**, Thân **+74**, Tất cả **+24** |
+| **6. Hộ thủ** | **Chân-Trùng Lâu Thủ** | `10553115` | 50 | — | **9 dòng `Seg=100` (Set 207)** |
+| **7. Yêu đai** | **Trùng Lâu Đới** *(không có bản Chân)* | `10553107` | 50 | — | **9 dòng `Seg=100` (Set 235)** |
+| **8. Hài** | **Chân-Trùng Lâu Ngoa** | `10553117` | 50 | — | **9 dòng `Seg=100` (Set 207)** |
+| **9. Hạng liên** | **Chân-Trùng Lâu Liên** | `10553103` | 50 | CX CB **410**, Né CB **136** | **9 dòng `Seg=100` (Set 182):** HP **+15.023**, MP **+9.066**, CX **+3.201**, Né **+491**, Hội **+13**, Thể/Định **+136**, Thân **+74**, Tất cả **+24** |
+| **10. Giới chỉ 1 & 2** | **Chân-Trùng Lâu Giới** + **Trùng Lâu Giới (Huệ Bổ)** | `10553104` `10422016` | 50 | Huệ Bổ: Ngoại/Nội công CB **965** | Chân: **9 dòng `Seg=100` (Set 182)**; Huệ Bổ: **13 dòng `Seg=4001`:** HP **+4.676**, MP **+2.421**, 4 hệ **+64**, Ngoại/Nội công **+824**, CX **+432**, Né **+144**, Hội **+10**, Lực/Linh **+45**, Thể/Định **+43**, Thân **+23**, Tất cả **+8** |
+| **11. Hộ phù 1 & 2** | **Chân-Trùng Lâu Ngọc** + **Trùng Lâu Ngọc (Huệ Bổ)** | `10553105` `10423026` | 50 | — | Như Giới chỉ |
+| **12. Ám khí** | **Kim Sí Linh Vũ** | `10155008` | 90 | — | **5 dòng `Seg=2001`:** HP **+591**, MP **+313**, Ngoại/Nội công **+52**, CX **+42**, Lực/Linh/Thể/Định/Thân **+10** |
+| **13. Long văn** | **Long Văn** | `10157001` | 80 | — | **Trần `Seg=4150`:** HP **+22.630**, MP **+11.644**, **4 hệ +292**, **Giảm kháng 4 hệ +36**, Ngoại/Nội công **+3.996**, Ngoại/Nội thủ **+3.976**, CX **+2.220**, Né **+740**, Hội **+35**, Lực/Linh **+208**, Thể/Định **+206**, Thân **+149**, Tất cả **+49** |
+| **14. Hào hiệp ấn** | **Huyền Vũ Hào Hiệp Ấn-Bát Cực** | `10159132` | 85 | — | `Seg=4001` (như Huệ Bổ) |
+| **15. Ngọc khảm** | **Hồng Minh Tinh Thạch C9·C9** (Công) / **Huyết Tinh Thạch C9** (Thủ) | `50921309` / `50913006` | — | — | Hỏa công **+410** & Giảm kháng Hỏa **+150** / HP **+18.780** |
+| **16. Vũ khí huyễn sắc** | Vũ khí ngoại hình Slot 19 (`Phù Dung Hương`, `Phượng-Thái Hư Trượng`…) | `10102201..` | 1 | — | Mang `Seg=3009` như Thần Khí — **chưa xác minh** có cộng chỉ số thật khi mặc hay chỉ là ngoại hình |
+
+> **Lỗi Huệ Bổ (đã sửa 15/11/2026):** Trùng Lâu Giới `10422016` và Trùng Lâu Ngọc `10423026` có cột 20 (Impact) là `5952`/`5953`. Đây là hiệu ứng Thần Khí: 2% khi đánh trúng gây Phong Huyết/Ma Tý cho mục tiêu, qua 2 hiệu ứng con `5954`/`5955`. File `Server/Config/StandardImpact.txt` của TLBBV2 thiếu cả 4 ID này, nên mặc đồ vào là process `Server` bị abort ("Bảo trì máy chủ"). Mạn Đà 3.3 (`filetlbb/tlbblãou`) cũng bị y như vậy: EquipBase gọi 5952/5953 nhưng StandardImpact không có. 69DO, FullQuest và tlbb129 thì có đủ. Cách sửa: chép 4 dòng `5952`–`5955` từ FullQuest (logic 88 và 14, thời gian 5 giây; 69DO để 15 giây), đệm cho đủ 250 cột, rồi chèn ngay sau dòng `5951`. Bảng phía client (`ImpactSEData_V1` 462–465) vốn đã có đủ, không phải sửa. Bản gốc: `StandardImpact.txt.bak_huebo_20261115`.
+>
+> **Chưa kiểm:** dòng `Impact` của Trùng Lâu/Thần Khí, hiệu ứng Set 182/207 (`EquipSetAttr` chỉ ghi mã `5712/5713` và `loại 1 = 10`), Võ Hồn/Chân Nguyên/Chiến Lệnh, và tổng Hỏa/HP khi full build — nên cột ước tính ở Phần II để trống.
+
+---
+
+### Server 32: `TLBB PRIVATE 2020` (醉江山 — Túy Giang Sơn 13 Phái — 2020)
+
+- **Đường dẫn:** Client `E:\games\TLBB\TLBB PRIVATE 2020\醉江山` | Server `E:\games\TLBB\TLBB PRIVATE 2020\tlbb`
+- **Nguồn số liệu (đo 14/11/2026):** `Public/Config/EquipBase.txt` (15.276 dòng, Tiếng Trung, **trùng** bản trong `tlbb.tgz`), `ItemSegValue.txt`, `EquipSetAttr.txt`, `GemInfo.txt` (2.724 dòng). Giá trị `Seg` là trần, chưa đối chiếu `Impact`; chưa vào game.
+- **Build đỉnh theo dữ liệu:** Thần Khí / Đồ Chế `Cấp 150 铸造` (`Seg=1150`, ví dụ `10205030`, `10206030`, `10207030`), `Trùng Lâu` 15 ID (`10553100..`, `10159133..135`), `Seg=100` (HP **+15.023**, MP **+9.066**), kích Set `182/198/199`; ngọc `红冥晶石·红利 (9级·9级)` Hỏa **+350**, `血精石·红利 (9级)` HP **+18.780**. Hệ phụ: Chân Nguyên, Hào Hiệp Ấn, Võ Hồn, Chiến Lệnh, Võ Đạo, 7 bảng `SuperWeapon*`.
+- **Chưa kiểm:** không lập bảng 16 vị trí vì tên vật phẩm Tiếng Trung chưa dịch và chưa đối chiếu `Impact`/Set `198/199`.
+
+---
+
+### Server 33: `KyUCFPT` (cliend-sever-2007 — FPT Launcher 10 Phái — 2014–2021)
+
+- **Đường dẫn:** Client `E:\games\TLBB\cliend-sever-2007\KyUCFPT` | Server `E:\games\TLBB\cliend-sever-2007\tlbb`
+- **Nguồn số liệu (đo 14/11/2026):** `EquipBase.txt` (26.114 dòng), `ItemSegValue.txt`, `GemInfo.txt` (890 dòng); `tlbb.tar.gz` **trùng** thư mục `tlbb`.
+- **Build đỉnh theo dữ liệu:** Đồ Chế `Cấp 150 Cấu Tạo` (`Seg=1150`, ví dụ `10203030`, `10204030`, `10205030`), `(Thần) Trùng Lâu` 12 món (`10310231..242`, `Seg=100`: HP **+12.520**, MP **+6.441**, **không** kích Set); ngọc `Hồng Minh Tinh Thạch-Thông Bảo C9·9` Hỏa **+350**, `Huyết Tinh Thạch-Thông Bảo C9` HP **+18.780**. Không có bảng Long Văn/Chân Nguyên/HXY/Chiến Lệnh trên server.
+- **Chưa kiểm:** chưa lập bảng 16 vị trí chi tiết từng món; chưa chạy server/client.
+
+---
+
+### Server 34: `HJ 64 Ver3` (Hoài Cựu 64-bit LL2.7 + Bot Python — 2024–2026)
+
+- **Đường dẫn:** Client `E:\games\tlbb_draft\HJ 64 Ver3\Client Ver3.0` | Server `E:\games\tlbb_draft\HJ 64 Ver3\home\tlbb1` (bản sao `/home/tlbb1` của VM `Server Ver3.0\TLBB.vmx`)
+- **Nguồn số liệu (đo 18/11/2026):** `Public/Config/EquipBase.txt` (19.959 dòng, nhiều hơn STT 22 68 ID), `ItemSegValue.txt`, `EquipSetAttr.txt`, `GemInfo.txt` (cả ba **trùng md5** STT 22). Seg đọc ở cột 90 `起始数值段` của `EquipBase`.
+- **Build đỉnh theo dữ liệu:** như bảng Server 22 (`Phiến Đúc 140` `10204029` `Seg=399`, Đồ Chế 9x–11x, Bộ 3 Món `Thiên Giám`, Ngọc C9 Thuần Tịnh), nhưng 6 vị trí Trùng Lâu (`Giáp, Kiên, Liên, Đái, Giới, Ngọc`) dùng bậc mới **`Chí Tôn-Trùng Lâu`** (`10413106`, `10415059`, `10420094`, `10421091`, `10422157`, `10423066`; 9 dòng, 9★, `Seg=116`: HP **+14.448**, MP **+7.432**, CX **+1.422**, Né **+474**, Hội **+13**, 4 hệ công **+26**) thay cho `Chân-Trùng Lâu` (`Seg=108`: HP +13.484).
+- **Chưa kiểm:** chưa lập bảng 16 vị trí chi tiết; chưa kiểm Set/Impact của bậc `Chí Tôn`; chưa vào game bằng client này.
+
+---
+
+### Server 35: `3.72 一键端` (ChangYou 经典 3.72 Một-Click, Server Từ Mã Nguồn C++ — 2026)
+
+- **Đường dẫn:** Client `E:\games\tlbb_draft\tlbb372\3.72一键端\Client` | Server `E:\games\tlbb_draft\tlbb372\3.72一键端\home\tlbb` (bản giải nén `/home` của VM `ServerVM\TLBB.vmx`, đang chạy ở `192.168.200.128`)
+- **Nguồn số liệu (đo 23/11/2026):** `Public/Config/EquipBase.txt` (24.989 dòng, 24.063 ID chung với VNG `STT 30`), `ItemSegValue.txt` (617 dòng). So từng món của bảng build Server 30: cả 20 món đều có trong 372, chỉ khác cột 19 (cột server riêng); dòng `Seg=100` và `Seg=4151` có cùng số với VNG.
+- **Build đỉnh theo dữ liệu:** **giống bảng Server 30**: vũ khí `长绝` (`10317043`, Lv102, 12 dòng `Seg=4151`), 13 món `真·重楼`/`重楼` (`10410151, 10413104, 10415055/056, 10414057, 10412099, 10421094, 10411103, 10420089, 10422149, 10423076, 10423025, 10423077`), `飞蝗石` `10155001`, `琉璃焰` `10156001`, `龙纹` `10157001`, `江湖令` `10158001`, `青龙豪侠印·太一` `10159001`, `梵灵珠·五行` `10154005`. **Khác Server 30:** không có 2 thú cưỡi thuộc tính `10141905`/`10141907`; 812 thú cưỡi `10141xxx` của bản này không có dòng thuộc tính.
+- **Chưa kiểm:** chưa lập bảng 18 vị trí riêng; chưa đo `GemInfo`, Impact, Set; chưa vào game bằng nhân vật Tiêu Dao.
+
+---
+
+## Phần IV: Bảng Đối Chiếu Các Hệ Thống Phụ Trợ Gia Tăng Sức Mạnh Trên 34 Server
+
+Ngoài 12–21 món trang bị mặc trực tiếp trên người, sức mạnh tổng thể (Max Power) của nhân vật **Tiêu Dao** còn được quyết định bởi **12 Hệ thống Phụ trợ** dưới đây. Bảng này tổng hợp chính xác sự hiện diện và trần sức mạnh của từng hệ thống trên 28 server `STT 01..29` (`STT 27` đã gộp vào `STT 28`). `STT 30–34` thêm sau, chưa đưa vào bảng này:
+
+| Hệ thống Phụ trợ | Nhóm Cổ Điển 0.26 (`STT 01`) | Nhóm 0.85 Chuẩn & Custom (`STT 02, 03, 04, 08`) | Nhóm Custom Siêu Cấp & 3.0–3.78 (`STT 05, 06, 07, 09, 10, 11, 12, 13, 14, 15, 18`) | Nhóm Hoài Cựu 9P/10P 32 & 64-bit (`STT 16, 17, 22..26, 28, 34`) | Nhóm ChangYou 3.72 & 14 Phái Hiện Đại (`STT 19, 20, 21, 29`) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **1. Cường Hóa (`EquipStrengthen`)** | Tối đa **+9** *(Tăng chỉ số cơ bản vũ khí/phòng cụ)* | Tối đa **+9** *(Riêng STT 03 mở rộng mốc Chí Tôn)* | Tối đa **+9 đến +99** *(STT 07, 10..15, 18 hỗ trợ tới lv 99)* | Chuẩn **+9** *(Tăng ~68%–110% chỉ số cơ bản)* | **Chí Tôn Cường Hóa Cấp 99** *(Tăng hàng ngàn Nội công/Phòng thủ CB)* |
-| **2. Khảm Ngọc (`GemInfo`)** | **3–4 lỗ, Ngọc C9** *(Chưa có Giảm kháng & Thuần Tịnh)* | **4 lỗ, Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **4 lỗ, Ngọc Kép C7·C7 / C9·C9** *(STT 09: Kháng +32.000; **STT 11: +1.020 Hỏa, +320 Thể, +162 Giảm kháng**; **STT 12: Trần C7 nhưng Thể +534**; STT 15: +420 Hỏa)* | **4 lỗ, Ngọc C9 Thuần Tịnh** *(Riêng STT 27 buff Giảm kháng +220, Thể +300)* | **4 lỗ, Ngọc Minh Tinh C9·C9** *(STT 21: +350 Hỏa & +150 Giảm kháng, +342 Thể)* |
+| **2. Khảm Ngọc (`GemInfo`)** | **3–4 lỗ, Ngọc C9** *(Chưa có Giảm kháng & Thuần Tịnh)* | **4 lỗ, Ngọc C9 Thuần Tịnh** *(Hỏa +220, Giảm kháng +150)* | **4 lỗ, Ngọc Kép C7·C7 / C9·C9** *(STT 09: Kháng +32.000; **STT 11: +1.020 Hỏa, +320 Thể, +162 Giảm kháng**; **STT 12: Trần C7 nhưng Thể +534**; STT 15: +420 Hỏa)* | **4 lỗ, Ngọc C9 Thuần Tịnh** *(Riêng STT 28 buff Giảm kháng +220, Thể +300)* | **4 lỗ, Ngọc Minh Tinh C9·C9** *(STT 21: +350 Hỏa & +150 Giảm kháng, +342 Thể)* |
 | **3. Điêu Văn (`DWConfig`)** | ❌ Chưa có | ❌ Chưa có *(Hoặc tích hợp qua Script)* | ✅ **Điêu Văn Cấp 10** *(Tăng +520 Thể lực/Thân pháp hoặc +700 Hỏa công/món)* | ✅ Hỗ trợ qua Lua / Thiên Giám | ✅ **Song Điêu Văn (Điêu Văn Kép Cấp 10)** trên cả 17 vị trí! |
 | **4. Tinh Thông Trang Bị (`EquipJingTong`)** | ❌ Chưa có | ❌ Chưa có | ✅ Mở trên STT 11, 12, 14, 15, 18 | ❌ Chưa có | ✅ **Tinh Thông Cấp 100 (3 dòng/món):** 8 món Công ép **3 dòng Hỏa công**, 9 món Thủ ép **3 dòng Thể lực**! |
 | **5. Chân Nguyên (`ZhenYuan`)** | ❌ Chưa có | ❌ Chưa có | ✅ Mở trên STT 10, 11, 12, 13, 14, 15, 18 *(12 ô Chân Nguyên Đỏ/Cam)* | ❌ Chưa có *(Thay bằng **Thú Hồn `PetSoul`** & **Võ Ý `Wuyi`**)* | ✅ **12 Ô Chân Nguyên Cam/Tím Cấp 9** *(6 ô Công tăng +% Thuộc tính trên trang bị, 6 ô Thủ tăng +% Thể lực)* |
@@ -987,9 +1066,9 @@ Ngoài 12–21 món trang bị mặc trực tiếp trên người, sức mạnh 
 
 ---
 
-## Phần V: Tổng Kết & Phân Loại 5 Trường Phái Build Tiêu Dao Trong 30 Server
+## Phần V: Tổng Kết & Phân Loại 5 Trường Phái Build Tiêu Dao Trong 34 Server
 
-Từ dữ liệu giải mã thực tế của cả **30 Server** (đã sắp xếp chuẩn theo dòng thời gian `STT 01..30`), người chơi và quản trị viên server có thể quy hoạch **Build Tiêu Dao Mạnh Nhất** theo **5 Trường Phái (Archetypes)** rõ ràng:
+Từ dữ liệu giải mã thực tế của cả **34 Server** (đã sắp xếp chuẩn theo dòng thời gian `STT 01..34`), người chơi và quản trị viên server có thể quy hoạch **Build Tiêu Dao Mạnh Nhất** theo **5 Trường Phái (Archetypes)** rõ ràng:
 
 1. **Trường phái 1 — Cổ Điển Thuần Nội Công & Chế 9x (`STT 01 - TLBB026_Offline`):**
    - Chưa có Giảm kháng, chưa có Trùng Lâu. Sức mạnh nằm ở **Đồ Chế 9x–100 (7 dòng, 8★)** cộng song song **Nội công + Thể lực + Thân pháp + Tất cả thuộc tính**, khảm **Hồng Tinh Thạch + Miêu Nhãn Thạch + Tử Ngọc**.
@@ -997,13 +1076,14 @@ Từ dữ liệu giải mã thực tế của cả **30 Server** (đã sắp x�
    - Sự lên ngôi của **Thần Khí 102 (`Đại Tống Quân Sầm` / `Phù Sinh` / `Thái Cổ Phiêu Linh`)**, **Ngọc Thuần Tịnh C9 (+220 Hỏa) + Lục Minh Thạch C9 (+150 Giảm kháng)**.
    - Ở bản chuẩn (`STT 02, 04`): Phối **Đồ Chế 11x (`Vong Xuyên`, `Khấp Lộ`, `Quy Túc`, `Cát Tường Dạ`, `Ưng Tường`)** với **cặp Nhẫn/Phù Trùng Lâu**.
    - Ở bản mở đủ Set Trùng Lâu (`STT 03, 08`): Mặc **Full 10 Món `(Thần) Trùng Lâu`** để lấy lượng máu, chính xác, né tránh, hội thủ vượt trội và kích hoạt dòng ẩn Set 184/185.
-3. **Trường phái 3 — Hoài Cựu Hiện Đại 9–10 Phái (`STT 16, 17, 22, 23, 24, 25, 26, 27`):**
+3. **Trường phái 3 — Hoài Cựu Hiện Đại 9–12 Phái (`STT 16, 17, 22, 23, 24, 25, 26, 28, 34`):**
    - Đặc trưng bởi **Bộ 3 Món Thiên Giám (Slot 19, 20, 21)**, **5 Món Trùng Lâu / Chân-Trùng Lâu** phối cùng **Đồ Chế 9x–11x** ở các vị trí Mão, Uyển, Thủ, Đai, Hài.
    - **Lưu ý Vàng:**
      - Trên `STT 16, 17, 26`: Luôn dùng `Chân-Trùng Lâu Liên` (`10420089`) & `Chân Trùng Lâu Ngọc` (`10423025`) vì có **13 dòng (+83 4 hệ)**.
      - Trên `STT 25 (tlbb-10p-vogioi)`: Phải dùng **`Trùng Lâu Liên/Giới/Ngọc` thường (`10420088`/`10422016`/`10423024`)** vì được mở **13 dòng (`Seg=100`: +32.221 HP, +110 4 hệ)** mạnh hơn bản Chân 9 dòng!
-     - Trên `STT 27 (Skynet_bot_ai)`: Dùng trọn bộ **`Chân·Chí Tôn Trùng Lâu` (`Seg=158..161`, +326 4 hệ/món)** và **`Đại Tống Quân Sầm · Thần Thoại` (`10563207`)**.
-4. **Trường phái 4 — ChangYou 3.6 / 3.63 / 3.72 / 3.78, 14 Phái & VNG 15 Phái Đỉnh Cao (`STT 12, 14, 15, 19, 20, 21, 28, 29, 30`):**
+     - Trên `STT 34 (HJ 64 Ver3)`: Dùng 6 món **`Chí Tôn-Trùng Lâu`** (`Seg=116`, HP +14.448) thay `Chân-Trùng Lâu` (`Seg=108`); hiệu ứng Set chưa kiểm.
+     - Trên `STT 28 (Skynet-bot)`: Dùng trọn bộ **`Chân·Chí Tôn Trùng Lâu` (`Seg=158..161`, +326 4 hệ/món)** và **`Đại Tống Quân Sầm · Thần Thoại` (`10563207`)**.
+4. **Trường phái 4 — ChangYou 3.6 / 3.63 / 3.72 / 3.78, 14 Phái & VNG 15 Phái Đỉnh Cao (`STT 12, 14, 15, 19, 20, 21, 29, 30, 31`):**
    - Nền tảng hoàn chỉnh nhất với **Thần Khí 102–105 `Phù Sinh` / `Phù Sinh Quan Khích` / `Thái Cổ Phiêu Vũ` / `Trường Tuyệt`**, **Chân·Trùng Lâu kích 2 Set ẩn**, **`Tụ Nghĩa Lệnh` / `Kim Lan Lệnh` / `Giang Hồ Lệnh`**, và **`Hào Hiệp Ấn`**.
    - Trên `STT 12 (TLBB 3D OFFLINE 3.63)`: Khai thác tối đa **6 Món `Chân·Trùng Lâu` (`Seg=4321`, +200 4 hệ & +24 Giảm kháng/món)** để kích hoạt đồng thời **Set `155 Trùng Lâu·Binh Tuyệt` (+20% HP, +4.799 Né tránh)** và **Set `156 Trùng Lâu·Phá Giáp` (+5.277 Chính xác, +89 Hội công)**, kết hợp **`Kim Lan Lệnh` (+66% HP)**, **`Thời Trang Thuộc Tính` (+120 4 hệ)** và **Ngọc C7 (`Hồng Bảo Thạch C7` +534 Thể lực)**.
    - Trên `STT 14 (TLBB 3.78)`: Tận dụng 2 món phụ kiện đột phá là **`Long Văn Cấp 80 Max` (`10157029`, +629 Hỏa công, +50% HP, +38 Giảm kháng)** và **`Ngự Dao Bàn` (`10156002`, +50% HP, +50% MP, +160 4 Giảm kháng)** kết hợp **`Thái Cổ Phiêu Vũ` (`10308155`)** & **Đồ Chế 150 (`150 Cấu Tạo`)**.
@@ -1011,9 +1091,100 @@ Từ dữ liệu giải mã thực tế của cả **30 Server** (đã sắp x�
    - Trên `STT 19 (tlbb_lee)` & `STT 29 (Level Up Games)`: Mặc **Mũ `Siêu Cấp Tai Thỏ`** + 3 món **`Chân-Trùng Lâu Uyển/Thủ/Ngoa` (`10553114..10553116`, +320 4 hệ/món)**.
    - Trên `STT 20 (tlbb129)`: Uyển/Thủ/Hài dùng **Đồ Chế 116–126** (`Quy Túc`, `Phệ Lân Huyền Thủ`, `Thệ Lân Thánh Lý`) — các món này **không có dòng 4 hệ công**, chỉ cho Ngoại/Nội công/thủ, Chính xác/Né và 5 thuộc tính chính *(đã đối chiếu lại 07/11/2026)*.
    - Trên `STT 21 (TLBB PB14P2024)`: Phối **5 Món `Chân·Trùng Lâu` (`Seg=4323`/`4324`, +221 4 hệ)** + **Bộ `Trùng Lâu·Phản/Triệu/Quy` (`Seg=100`, +100 4 hệ)** + **Đồ Chế 150 (`Seg=1142..1150`)** + Ngọc Tinh Khiết C9 (+350 thuộc tính).
-   - Trên `STT 28 (Skynet-bot)`: Đeo thêm cặp **`Chân·Trùng Lâu Giới/Ngọc` (`10422149`/`10423025`, 13 dòng, +105 4 hệ, +45 Hội công)** ở ô Nhẫn #2 và Phù #2.
+   - Trên lõi 3.72 từng nằm ở `Skynet-bot\tlbb` (đã xoá, cùng họ `STT 20`): Đeo thêm cặp **`Chân·Trùng Lâu Giới/Ngọc` (`10422149`/`10423025`, 13 dòng, +105 4 hệ, +45 Hội công)** ở ô Nhẫn #2 và Phù #2.
    - Trên `STT 30 (TanThienLong - VNG Official)`: Đỉnh cao 15 môn phái với **Thần Khí 9★ `Trường Tuyệt` (`10317043`, +18% HP, +169 Băng/Độc)** + **Full 10 món `Chân-Trùng Lâu` VNG (`Seg=100`, kích Set 182 & Set 207: +5% HP)** bộc phá toàn diện với các Impact độc quyền (**Bạo kích +10%, 3% x5 Bạo kích, Sát thương +15%, Miễn dịch khống chế 5s, Giảm 10–15% sát thương**), kết hợp **Bí Bảo Trấn Phái (Slot 23)**, **Hào Hiệp Ấn (Slot 21)**, **Giang Hồ Lệnh (Slot 20)**, **Long Văn (Slot 19)** và **Thượng Cổ Thần Thú thuộc tính (`Seg=2209`: +51.020 HP & +510 Hỏa công)**.
+   - Trên `STT 31 (TLBBV2 - SV 16 phái)`: **TK 102 `Phù Sinh` (`Seg=3009`, +20% HP, +178 4 hệ, +45 Giảm kháng)** + **Full 10 món Trùng Lâu `Seg=100` (HP +15.023, Tất cả +24)** kích Set 182 & 207, đôi Nhẫn/Phù `Huệ Bổ` 13 dòng ở ô #2, **Long Văn `Seg=4150` (+292 4 hệ, +36 Giảm kháng)** và **Hồng Minh Tinh Thạch C9·9 (+410 Hỏa, +150 Giảm kháng)**.
 5. **Trường phái 5 — Custom 16–19 Dòng, Cầm Long Thức, Ám Hắc Quần Phục & Siêu Cấp Chuyển Sinh (`STT 05, 06, 07, 09, 10, 11, 13, 18`):**
    - Các trang bị `Chân·Trùng Lâu` / `Chí Tôn·Trùng Lâu` được mở khóa tối đa **12–19 dòng thuộc tính** (cộng cả 4 hệ công lẫn Giảm kháng 4 hệ trên cùng 1 món đồ như ở `STT 05, 07, 11, 13, 18`), hoặc chia riêng trang sức theo hệ Hỏa (`[69 Dragon] Legendary Fire` ở `STT 06`).
    - Ở **`STT 11 (TLBB 3.6 OFFLINE - Cầm Long Thức)`**: Thần Khí **`Mã Nhã Chi Linh` (`10558701`)** cộng tới **+1.500 4 hệ & +500 Nội/Thể**, đi kèm viên **`Hồng Minh Tinh Thạch C9·9` (`50921309`)** cộng đồng thời **3 chỉ số (+1.020 Hỏa công, +320 Thể lực, +162 Giảm kháng Hỏa)** và bộ **5 Món `Chân·Trùng Lâu` (`Seg=4243`, 19 dòng)**.
    - Ở **`STT 18 (暗黑群服HoaiNiem)`**: Nhân vật mặc tới **21 món trang bị** gồm **5 Món `Chí Tôn·Trùng Lâu` (`Seg=5004`, +493 4 hệ & +160 Giảm kháng/món)** + **5 Món `Chân·Trùng Lâu` (`Seg=2152`, +600 tiềm năng & +432 Tất cả/món)** + **Bộ 6 Món `Thiên Giám Linh Vũ`** + **`Bách Bảo Nang/Rương` 20 dòng**; và đạt đỉnh điểm số học tuyệt đối ở **`STT 09 (TLBB chuyen sinh)`** với bộ **`Siêu Cấp.Song Long Trùng Lâu +15` (+170.000 HP & +13.000 4 hệ mỗi món)**.
+
+---
+
+## Phần VI: Tạo / Sửa Dữ Liệu Nhân Vật Trực Tiếp Trong Database (`t_iteminfo`) — Quy Trình Đã Chạy Thực Tế Trên Server 20 (tlbb129)
+
+> **Mục đích:** để bất kỳ AI/model nào đọc xong có thể dựng build (Phần III) cho một nhân vật trên **bất kỳ bản nào trong 30 client+gs**, mà không cần vào game bấm từng bước. Tính năng nào bản đó không có (Điêu Văn, Tinh thông, Tinh Thối, 4 lỗ, Cường hóa…) thì **bỏ qua**, đừng ép.
+> **Nguồn:** đã làm thật trên `tlbb129` (nhân vật `EmBeMo`, `charguid=1610000007`) ngày 12/11/2026, kiểm tra bằng tooltip trong game. Mục ghi **[đã kiểm]** là đã xem tooltip khớp; **[suy đoán]** là chưa chắc.
+
+### 1. Kết nối & bảng liên quan
+
+- DB: MySQL `tlbbdb`, tài khoản `root`, mật khẩu `1` (xem `GHI_CHU_SERVER.txt` trên VM; bản khác thì tìm `LoginInfo.ini` / `ShareMemInfo.ini`: `DBName`, `DBPassword`). Lệnh: `mysql -uroot -p1 tlbbdb -N -e "..."`.
+- Bảng nhân vật `t_char` (`charguid`, `charname`...). Bảng đồ `t_iteminfo`, mỗi dòng là 1 món:
+  `aid` (auto) · `charguid` · `guid` (id món, duy nhất toàn server) · `world` · `server` · `itemtype` (ID món) · `pos` (ô) · `p1..p21` (int có dấu 32-bit) · `creator` (chuỗi) · `isvalid` · `dbversion` · `fixattr` · `var` · `visualid` · `maxgemid`.
+  **Luôn chạy `describe t_iteminfo` trước**: số cột `p` và tên có thể khác ở bản khác.
+- Khóa duy nhất `(charguid, pos)`, nên **không INSERT được vào ô đã có dòng (kể cả `isvalid=0`)**. Muốn "tạo" món vào ô trống cũ thì **UPDATE dòng `isvalid=0` đó**, đặt `isvalid=1`, `guid` mới (= `max(guid)+5000`, tránh trùng bộ đếm của server), `itemtype` và các `p`.
+- Ô: `0–59` = túi. `240+` = đang mặc. Quan sát trên EmBeMo: 240 vũ khí · 241 mão · 242 giáp · 243 hộ thủ · 244 hài · 245 đai · 246 và 251 giới chỉ · 247 hạng liên · 249 long văn · 250 lệnh bài · 252 và 253 hộ phù · 254 hộ uyển · 255 hộ kiên · 257 ám khí (Kim Sí Linh Vũ). Khi nhân vật **mặc** món từ túi, server tự đổi `pos`.
+- `clear_bag.sh <tên> <từ_ô> <đến_ô>` trên VM chỉ đặt `isvalid=0` (không xóa dòng), nên túi thường đầy dòng `isvalid=0` dùng lại được.
+
+### 2. Quy tắc an toàn (BẮT BUỘC, rút từ lỗi thật)
+
+1. **Nhân vật phải offline.** Khi đang online, server (ShareMemory) ghi đè lại DB sau khoảng 40 giây: sửa của ta **tự mất** (đã gặp: đặt Cường hóa lúc online, 45 giây sau về giá trị cũ). Cách chắc ăn: thoát game, hoặc `bash /home/tlbb/quick-restart.sh` (chỉ restart Server, ngắt kết nối người chơi) rồi sửa ngay.
+2. Sau khi sửa: `sleep 45` rồi SELECT lại; còn nguyên giá trị là xong. Nếu về cũ thì nhân vật vẫn đang online.
+3. **Sao lưu trước:** `create table t_iteminfo_bak_<tên> as select * from t_iteminfo where charguid=<G> and (pos>=240 or pos<60)`. Khôi phục bằng `update ... join bak on aid`.
+4. Sửa `p` bằng toán tử bit trong SQL (`p5=(p5&-65281)|...`), **đừng gõ tay số hex đổi sang thập phân**: đã từng nhập sai (`84346889` thay vì `84476937`). Giá trị âm là bình thường (int 32-bit có dấu).
+5. Thử từng nhóm trên 1 món, nhờ người dùng xem tooltip, rồi mới nhân ra cả bộ. Món "Đồ Chế" khác họ Trùng Lâu: **đừng chép khối từ món Liên sang** (xem mục 6).
+6. Vào VM bằng SSH (script `vmrun`/`vmput` cục bộ chỉ là wrapper paramiko, không bắt buộc). Copy file config server rồi `quick-restart.sh` (đổi MySQL timeout thì `quick-restart.sh full`).
+
+### 3. Giải mã các trường `p` (món trang bị)
+
+| Trường | Ý nghĩa | Ví dụ (EmBeMo) |
+|---|---|---|
+| `p1..p4` | **4 lỗ ngọc.** Mỗi lỗ = `((ID_ngọc − 0x3000000) << 8) \| 3`. Lỗ chưa đục = `0`; lỗ đã đục rỗng = `3`. Món Đồ Chế có `p1` byte thấp `0x16`: **giữ nguyên byte thấp**, chỉ đổi 3 byte cao. **[đã kiểm]** | Hồng Bảo Thạch c8 (`50813004`) → `0x07584C03` |
+| `p5` | byte0 = **số lỗ − 1** (4 lỗ ⇒ `03`); byte1 = cờ trạng thái (Trọng Lâu thường `01`, món Liên đã xử lý `51`, Đồ Chế `03`); byte2 = **độ bền hiện tại**; byte3 = **số ngọc đang gắn** (4). Muốn hiện đủ 4 ngọc: `p5=(p5&0x00FFFF00)\|3\|(4<<24)`. **[đã kiểm]** (lỗ 4 không hiện khi `p5` còn 0) | `0x04FF5103` |
+| ⚠ vũ khí | **Không chép `p5` byte1 (`0x11`→`0x51`) và `p7` byte1 (`04`) từ món Liên sang vũ khí**: vũ khí hiện trên người, nhân vật bị phủ ô đỏ chữ `Fairy.log` (hiệu ứng thiếu). Giữ byte gốc của vũ khí (Phù Sinh: `p5` byte1 `11`, `p7` byte1 `00`). | |
+| `p6` | byte1 = độ bền tối đa (`FF`=255, `C8`=200) | `0xFF00` |
+| `p7` | byte0 = **số sao** (1–9; Long văn mẫu `01` = 1 sao; đặt `09` = 9 sao); **byte2 = cấp Cường hóa** (0–99) **[đã kiểm: đổi byte này đổi Xuyên thích]**; byte1 và byte3 liên quan Thăng linh/Tinh Thối **[suy đoán; họ Trọng Lâu đang đặt `04`/`05` theo món Liên]** | `0x05630409` = 9 sao, +99 |
+| `p7` byte3 + `p8` | **Điêu Văn Song Cực** (giải mã từ `Serverhook.so`, `DiaoWen::GetIntAttr` đọc byte `0x61` và word `0x62` của món): **DW1 = (`p7` byte3 << 3) \| (`p8` & 7)**, **DW2 = (`p8` & 0xFFFF) >> 3**. Id tra `DiaowenInfo.txt` (cột 1; ≤ 1769). Họ Trọng Lâu `p7` byte3 = `05`, `p8=0x2C10` ⇒ 40 Vong Vô C10 + 1410 Hỏa Công C10. Ghi: `p7` byte3 = DW1>>3; `p8` = (`p8` & 0xFFFF0000) \| (DW2<<3) \| (DW1&7) — **giữ word cao** (Đồ Chế/vũ khí `0xFAFA`). Giá trị mỗi cấp giống nhau giữa các nhóm (cột 5), vd Thể lực C10 +280, Hỏa công C10 +240, Băng kháng C10 +90, Giảm kháng Hỏa C10 +90. EmBeMo: vũ khí 1460+1410 (Thể lực–Hỏa công), Hộ uyển 670+830 (Hỏa công–Giảm kháng Hỏa), Hộ thủ/Hài 450+700 (Thể lực–Băng kháng) | |
+| `p10` | byte0 = số sao (lặp với `p7`); byte3 = `0x42` ở món đã giám định (Long văn chưa giám định = `0x00`) **[đã kiểm]** | `0x42FFFF09` |
+| `p11`, `p12` | **Mặt nạ dòng thuộc tính đã giám định.** Gộp `p12:p11` thành 64 bit; bit `n` bật nghĩa là cột `(n+39)` của `EquipBase.txt` được hiển thị (đúng cho cột ≥ 40, kiểm bằng 7 dòng của món Liên). Byte cao `p12` (bit 56–63) là giá trị riêng từng món, **không phải mặt nạ**, giữ nguyên | Liên: `p11=0x08000092`, `p12=0x03000150` |
+| `creator` `&T` + 3 chữ loại + 3×2 hex cấp | **Tinh thông** nằm trong chuỗi `creator`, KHÔNG phải `p13..p16` (giải mã từ `Serverhook.so` `Obj_Human::JingTong::GetIntAttr`): `&T` + 3 ký tự loại (`A`=1 … `T`=20, id trong `JingTongTab.txt`: B=Hỏa tấn công, K=Thể lực, A=Băng, C=Huyền, D=Độc, H=Chính xác…) + 3 cặp hex cấp (`64`=100). Ví dụ `&TBBB646464&W09` = 3 dòng Hỏa tấn công Lv100; đồ thủ dùng `&TKKK646464&W09` (3 dòng Thể lực). `p13..p16` KHÔNG phải tinh thông (xem dòng Tinh Thối). | |
+| `p13..p15` | **Tinh Thối (+x% mỗi dòng thuộc tính)** (giải mã từ `LuaFnEquipUpstage` trong `Serverhook.so` + đối chiếu tooltip). Ghép byte `p13,p14,p15` (little-endian, 12 byte) rồi **bỏ byte đầu**: 3 dword 32-bit `D1,D2,D3` bắt đầu từ byte 1 (dword thứ 3 mượn byte thấp của `p16` = `05`). `D1 = 100000000 + a·1000000 + b·10000 + c·100 + d`, `D2 = 100000000 + e·1000000 + f·10000 + g·100 + h`, `D3 = 100000000 + i`. 9 số `a..i` (0–99) là % của các dòng thuộc tính theo thứ tự hiện trên tooltip (Ngoại công, Nội công, Chính xác, Chí mạng, Cường lực, Nội lực, Thể lực, Trí lực, Tất cả thuộc tính…). Chưa tinh thối = `D=100000000` (`p13=0xF5E10000`, `p14=p15=0xF5E10005`). Mẫu Liên: `12,9,23,16,26,26,17,7,18`. EmBeMo: mỗi món random 20–30 (tối đa 30). **[đã kiểm]** | |
+| `creator` | Chuỗi ký hiệu tạc khắc/điêu văn, vd `&TBBB646464&W09`; có chuỗi này tooltip hiện `Đã được tạc khắc` + Điêu Văn Song Cực. Bản bot khác dùng `&ZX001001001` | |
+
+Ngọc: ID lấy từ `baoshipingfen.txt` / `ITEMS_GEMS.md` của bản đó. Bộ ngọc Tiêu Dao dùng cho EmBeMo:
+- **Liên / Giới / Ngọc / Trùng Lâu Giới/Ngọc:** `50813004` Hồng Bảo Thạch c8 · `50802007` Thuần Tịnh Hồng Tinh c8 · `50821308` Hồng Minh Tinh 8-8 ×2.
+- **Nhóm Công (Vũ khí, Hộ uyển):** `50802007`, `50821003`, `50803001`, `50804002`.
+- **Nhóm Thủ (Mão, Giáp, Kiên, Đai, Hộ thủ, Hài):** `50813004`, `50814001`, `50812007`, `50813003`.
+- **Long văn:** `50813006`, `50802007`, `50821308`, `50821308`.
+
+### 4. Cường hóa / Xuyên thích
+
+- Cấp Cường hóa nằm ở `p7` byte2. Giá trị **Xuyên thích** lấy từ `ItemEnhance.txt` (cột 12 = xuyên thích công, cột 13 = xuyên thích thủ; cột 1 = `装备点`, cột 2 = `强化等级`). Client và server **dùng cùng bảng**.
+- Bản gốc `tlbb129` có bảng **gấp 5 lần** bản chuẩn: Cường hóa +99 → **8100**, trong khi ảnh tham khảo (`docs/trang-bi-zFatherOld/2.png`, `3.png`: +97 → 1560, +99 → 1620) và `4.TLBB HJ64`, `Skynet-bot/CLIENT` đều cho **+99 → 1620**. Đã chia cột 12 và 13 cho 5 ở cả `tlbb/Public/Config/ItemEnhance.txt` và `2.Client/Data/Config/ItemEnhance.txt` (commit `a19d26a6`), sau đó đặt `p7` byte2 = 99 ⇒ Xuyên thích +1620 **[chờ người dùng xác nhận bằng tooltip]**.
+- **Bản khác:** so `ItemEnhance.txt` với bảng chuẩn (+99 → 1620). Nếu lệch ×5 thì chia 5. Số dòng và `装备点` có thể khác (bản chuẩn 19 điểm, 129 có 23 điểm) nên đối chiếu theo `(điểm, cấp)`.
+
+### 5. Thứ tự làm cho một nhân vật mới (checklist cho AI)
+
+1. Lấy `charguid` từ `t_char`; `describe t_iteminfo`; liệt kê món đang mặc (`pos>=240`); sao lưu.
+2. Từng món: chọn bộ ngọc (mục 3), tính `p1..p4`, đặt `p5` (số lỗ / số ngọc).
+3. Đặt sao: `p7` byte0 và `p10` byte0 = 9; `p10 \|= 0x42000000` nếu chưa giám định.
+4. Món **cùng họ** món mẫu đã làm tay trong game (Trọng Lâu / Chân·Trùng Lâu): chép `p5` (byte1), `p7`, `p8`, `creator`, `p13..p16` từ món mẫu, **giữ** byte thấp `p7`; rồi đặt Cường hóa (`p7` byte2).
+5. Món **khác họ**: chỉ làm ngọc + sao + cường hóa; thêm từng trường một và nhờ xem tooltip.
+6. Long văn tạo mới: dùng một dòng long văn có sẵn làm khuôn (UPDATE dòng `isvalid=0`), đặt ngọc + `p7` byte0 = 9 + `p10=0x42FFFF09` + mặt nạ `p11/p12` theo các cột `EquipBase` muốn hiện (vd Hỏa công col40 → bit1, Nội công col57 → bit18, Chính xác col66 → bit27, Chí mạng col68 → bit29, Thể lực col75 → bit36, Thân pháp col77 → bit38, Kháng chí mạng col78 → bit39 ⇒ `p11=0x28040002`, `p12=0x4F0000D0`).
+7. `sleep 45`, SELECT lại, nhờ người dùng đăng nhập kiểm tra tooltip.
+
+### 6. Bài học và việc chưa làm
+
+- **Đồ Chế (Hộ uyển 10214031, Hộ thủ 10212098, Hài 10211092):** chép `p5` byte1 (`03` → `51`) làm tooltip về **"Chưa giám định"** và mất dòng ngọc; đã khôi phục. Đã thử 3 cách (OR `0x5000` vào `p5`; chép `p7`; chép `creator`) để tìm trường làm hiện Cường hóa/Xuyên thích/Tạc khắc, **kết quả chưa có khi viết tài liệu**.
+- **Đã giải (13/11/2026):** Điêu Văn cho Đồ Chế, Tinh thông phòng cụ, Thiên Đạo, Tinh Thối % (xem mục 7). **Còn chưa giải:** Giám định (Toàn mỹ +60%), Mở rộng thuộc tính, Song Cực của Bá Vương Lệnh / Kim Sí Linh Vũ (ảnh `45.png`, `46.png`).
+- Tooltip Việt hóa dùng `SuperTooltip_FixDesc` / `SuperTooltip_FixJT` (client lua) để sửa "Xuyên thích" và tên Tinh thông bị nuốt chữ đầu bởi mã màu `#H`.
+- Khi client/gs **không có tính năng** (vd bản 0.26 không có Điêu Văn, Tinh thông, 4 lỗ cực hạn, `p13..p16`): **bỏ qua**, đừng đặt giá trị; cột `p` lạ có thể làm server đọc sai món.
+
+### 7. Nhật ký thực hiện: tối ưu 14 món đang mặc của EmBeMo (`charguid 1610000007`, 13/11/2026)
+
+Món mặc ở `pos 240..255` (bỏ `248`, `250`; **không đụng `pos 256`**). Nhóm: **vũ khí** `240` · **thủ** `241, 242, 243 (Hộ thủ), 244 (Hài), 245, 255` · **công** `246, 247, 251, 252, 253, 254 (Hộ uyển)` · **Long Văn** `249`. Làm lần lượt, mỗi bước: nhân vật offline → sao lưu → UPDATE → `sleep 45` → SELECT lại → người dùng xem tooltip.
+
+| Bước | Việc | Giá trị đã ghi | Kết quả |
+|---|---|---|---|
+| 0 | Sao lưu trước mỗi đợt | `t_iteminfo_bak1_embemo` … `t_iteminfo_bak8_embemo` (`create table … as select * from t_iteminfo where charguid=1610000007 and pos>=240`) | Khôi phục bằng `update t_iteminfo t join bakN b on t.aid=b.aid set t.pX=b.pX` |
+| 1 | **Tinh thông** theo nhóm (trước đó toàn Hỏa công) | thủ: `creator='&TKKK646464&W60'` (3 dòng Thể lực Lv100) · công: `'&TBBB646464&W60'` (3 dòng Hỏa tấn công) · Long Văn: `'&TBBB646464&W09'` · vũ khí: `'&ZX001001001&TBBB646464&W09'` | ✅ |
+| 2 | Đồ Chế (Hộ uyển 10214031, Hộ thủ 10212098, Hài 10211092) phải bật cờ mới hiện Tinh thông/Tạc khắc | `p5 = p5 \| 0x5000` (vd Hộ uyển `0x04FF5303`) | ✅ |
+| 3 | **Điêu Văn kép** cho món còn thiếu (công thức ở mục 3) | Vũ khí: `p7=0xB6630007`, `p8=0xFAFA2C14` (1460 Thể lực C10 + 1410 Hỏa công C10) · Hộ uyển: `p7=0x53630409`, `p8=0xFAFA19F6` (670 Hỏa công + 830 Giảm kháng Hỏa) · Hộ thủ, Hài: `p7=0x38630409`, `p8=0xFAFA15E2` (450 Thể lực + 700 Băng kháng) | ✅ |
+| 4 | ⚠ Lỗi **ô đỏ `Fairy.log`** trên vũ khí | Nguyên nhân: chép `p5` byte1 (`0x51`) và `p7` byte1 (`04`) của món Liên sang vũ khí. Sửa: trả vũ khí về `p5=0x04D71103` (byte1 `11`), `p7` byte1 `00`. Log client: `2.Client/Bin/LogDirectory/Fairy_0.log`, `Fairy_1.log` | ✅ |
+| 5 | **Tinh Thối** random 20–30% cho cả 14 món | Ghi `p13..p15` theo công thức mục 3 (9 số %, seed 20261113) | ✅ |
+| 6 | **Thiên Đạo (+60%)** cho 12 món | Hậu tố `&Wnn` trong `creator`: `01–19` Thăng linh, `20–59` Vương Quyền, **`≥60` Thiên Đạo** (+60%). Đặt `&W60` cho 12 món thủ/công; Long Văn và vũ khí giữ `&W09`. Client đọc qua `PlayerPackage:GetEquipZhiZunType` (`supertooltip.lua` ~dòng 665, tiêu đề `[Thiên Đạo]` + viền `SuperEquip_Big`) | ✅ |
+| 7 | ❌ **Giám định "Toàn mỹ +60%" — THỬ SAI, ĐỪNG LẶP LẠI** | Đoán `p19=-1`, `p20 \|= 0xFFFF`, `p10` byte3 `0x42` ⇒ vào game **HP −2.366.175**, chết, đen màn hình. Khôi phục `p10, p19, p20` từ `bak8` và `update t_char set hp=100000 where charguid=1610000007`. Server ghi độ giám định 6 byte ở struct món `+0x64` (`LuaFnReSetItemAptAX`, `ItemAptRate.txt`: mức 255 → 60%) nhưng **chưa biết nằm ở cột nào trong DB**; cần một món giám định thật trong game để so | Đã khôi phục |
+| 8 | Client: tooltip rộng 400px | `SuperTooltip.layout.xml`, `SuperTooltip2.layout.xml`: khung `w:300→400`, `MaxWidth/MinWidth 296→396`; ô `Item4` (Cường hóa) `w:81→170` để hiện đủ `+99`. Nhãn `Giảm X.Thích`, Song Cực `Song Cực Điêu Văn` (`StrDictionary` `SSXDW_140819_09/31/65`) | ✅ (+99 chờ xem) |
+| 9 | Client Alt+C | Nhãn Huyết/Khí/Nộ/Cường lực… cao `20→23`; tab "Khác" rộng `34→44`; cột xanh/đỏ cạnh ô trang bị: bản 129 đã xoá lời gọi `SelfEquip_UpdateGemContainer()` nên thanh nền tối luôn đè lên; gọi lại hàm này, xanh = ô có đồ, đỏ = ô trống (Game.exe và server 129 không có hệ Vạn Bảo/skill 278, chỉ client x64 của 372dragon có `SplitWearedEquipGem`/`GetGemContainer_Gem`); huy hiệu **Phẩm vị võ học** vẽ lại số `0–20` thay chữ Hán (`tools/secttitle_vh.py` → `axppatch.py apply`) | chờ xem |
+
+**Cách làm cho nhân vật khác:** đổi `charguid`, giữ nguyên thứ tự 0 → 6; bỏ bước 7 cho tới khi giải mã được cột giám định.
