@@ -1038,10 +1038,30 @@ Tuy nhiên, khi soi sâu vào bảng `EquipBase.txt` và `ItemSegValue.txt`, **b
 
 ### Server 35: `3.72 一键端` (ChangYou 经典 3.72 Một-Click, Server Từ Mã Nguồn C++ — 2026)
 
-- **Đường dẫn:** Client `E:\games\tlbb_draft\tlbb372\3.72一键端\Client` | Server `E:\games\tlbb_draft\tlbb372\3.72一键端\home\tlbb` (bản giải nén `/home` của VM `ServerVM\TLBB.vmx`, đang chạy ở `192.168.200.128`)
+- **Đường dẫn:** Client `E:\games\tlbb_draft\tlbb372\3.72\Client` | Server `E:\games\tlbb_draft\tlbb372\3.72\GameServer\home\tlbb` (bản giải nén `/home` của VM `ServerVM\TLBB.vmx`, đang chạy ở `192.168.200.128`)
 - **Nguồn số liệu (đo 23/11/2026):** `Public/Config/EquipBase.txt` (24.989 dòng, 24.063 ID chung với VNG `STT 30`), `ItemSegValue.txt` (617 dòng). So từng món của bảng build Server 30: cả 20 món đều có trong 372, chỉ khác cột 19 (cột server riêng); dòng `Seg=100` và `Seg=4151` có cùng số với VNG.
 - **Build đỉnh theo dữ liệu:** **giống bảng Server 30**: vũ khí `长绝` (`10317043`, Lv102, 12 dòng `Seg=4151`), 13 món `真·重楼`/`重楼` (`10410151, 10413104, 10415055/056, 10414057, 10412099, 10421094, 10411103, 10420089, 10422149, 10423076, 10423025, 10423077`), `飞蝗石` `10155001`, `琉璃焰` `10156001`, `龙纹` `10157001`, `江湖令` `10158001`, `青龙豪侠印·太一` `10159001`, `梵灵珠·五行` `10154005`. **Khác Server 30:** không có 2 thú cưỡi thuộc tính `10141905`/`10141907`; 812 thú cưỡi `10141xxx` của bản này không có dòng thuộc tính.
 - **Chưa kiểm:** chưa lập bảng 18 vị trí riêng; chưa đo `GemInfo`, Impact, Set; chưa vào game bằng nhân vật Tiêu Dao.
+
+---
+
+### Server 36: `TLBB HJ64 15P` (Hoài Cựu 64-bit LL2.7 — 15 Phái, Bản Đóng Gói Mới Của HJ 64 Ver3 — 2026)
+
+- **Đường dẫn:** Client `E:\games\tlbb_draft\TLBB HJ64 15P\1. Client HJ64` | Server = máy ảo VMware `2. Server HJ64\TLBB.vmx` (CentOS Stream 9, hostname `luoluo`, IP `192.168.200.128`), backup đầy đủ ở `TLBB HJ64 15P\Server HJ64 Backup`. Bộ cài kèm bảng điều khiển `Chay Game.exe` (1-click bật/tắt server + bot + game, đăng ký TK) và Tool Bot web; `HUONG DAN CHUYEN MAY.txt`, `HUONG DAN TOOL BOT.txt`.
+- **Nguồn số liệu (đo 30/11/2026):** client `Data\Config` (376 bảng; `EquipBase.txt` **20.505 dòng**, `XinFa_V1.txt` 119 dòng) đối chiếu trực tiếp với `HJ 64 Ver3` (`EquipBase` 19.959, `XinFa_V1` 98). SSH vào VM (`root`) đo server: `/home/tlbb1` đang chạy (`Server1/World1/Login1` cổng Game `5500` / Login `6500` / World `7777`), `Public/Config` **222 bảng**, MySQL 8 (`tlbbdb_main` 55,6 MB/29 bảng, `tlbbdb_10` 7,1 MB, `web`) + Redis 6, billing Go `:12345`, 3 bot systemd (`botd`/`botd-train`/`botd-codinh`). 108/376 bảng `Data\Config` khác bản Ver3.
+- **Build đỉnh theo dữ liệu:** **như Server 34** (`HJ 64 Ver3`): 6 vị trí Trùng Lâu dùng bậc **`Chí Tôn-Trùng Lâu`** `Seg=116` (`10413106, 10415059, 10420094, 10421091, 10422157, 10423066`; HP **+14.448**, CX **+1.422**, Né **+474**, Hội **+13**), vũ khí/đồ chế + Thiên Giám/Linh Vũ cùng dải. **Khác Ver3:** `EquipBase` thêm **546 ID** (dải Thần Khí `1030xxxx` +198, thú cưỡi `1014xxxx` +153, `1012xxxx` +141, `1011xxxx` +36, Trùng Lâu `1041/1042xxxx` +18); `XinFa_V1` thêm 3 hệ **phái 13/14/15** → **15 phái theo dữ liệu** (0–8, 10–15). MaxLv vẫn **150**.
+- **Chưa kiểm:** chưa lập bảng 16 vị trí chi tiết; chưa đo Set/Impact của phần ID mới; chưa xác định tên 3 phái 13/14/15, chưa vào game xác nhận; chưa so chỉ số từng dòng Thần Khí mới với Ver3.
+
+---
+
+### Server 37: `tlbb_lee_c++` (Hoài Cựu 15 Phái — Server Viết Lại Bằng C++17 — 2026)
+
+> ⚠️ **LƯU Ý ĐẶC BIỆT — NGUỒN RẤT QUÝ:** `STT 37` là **mã nguồn C++17 viết lại toàn bộ server** (GameServer + World + Login + ShareMemory + billing Go), không phải bản vá nhị phân. Khi đụng tới phải **phân tích kỹ**: đọc `docs/PROJECT_STATUS.md`, `docs/M10_NGHIEM_THU.md`, `analysis/server/*` (nếu có) trước khi sửa; không xoá/ghi đè bản gốc `E:\games\tlbb_lee_c++\*.tar.gz`; mọi thay đổi làm trên bản sao. Chú ý 4 thư mục bị đổi tên khi giải nén trên Windows (`src/login~case2`, `src/world~case2`, `src/Common~case2`, `src/ShareMemory~case2`): build phải giải nén lại trên Linux hoặc đổi tên về gốc.
+
+- **Đường dẫn:** Client `E:\games\tlbb_lee_c++\CLIENT` | Server chuẩn `E:\games\tlbb_lee_c++\tlbb15p2910\tlbbsrc` (binary `Server/srcbin`, bản mới hơn ở `tlbbsrc_update\srcbin`) | Mã nguồn `E:\games\tlbb_lee_c++\tlbb_src\tlbb_src`.
+- **Nguồn số liệu (đo 06/12/2026):** `Public/Config/EquipBase.txt` **20.186 dòng** (VISCII), so với `STT 36` chung 16.718 ID; `XinFa_V1` 15 phái (0–8, 10–15); `PlayerExpLevel` tới 150.
+- **Trùng Lâu:** 28 ID, 10 vị trí (`Giáp, Kiên, Liên, Đai, Giới, Ngọc` + `Chân-Trùng Lâu Uyển/Thủ/Ngoa/Khôi` `10553114..118` cấp 100); **không có** `Chí Tôn-Trùng Lâu` `Seg=116` như Server 34/36.
+- **Chưa kiểm:** chưa lập bảng build 16 vị trí; chưa đo `ItemSegValue`, Set, Impact, `GemInfo`; chưa vào game bằng nhân vật Tiêu Dao.
 
 ---
 
@@ -1188,3 +1208,28 @@ Món mặc ở `pos 240..255` (bỏ `248`, `250`; **không đụng `pos 256`**).
 | 9 | Client Alt+C | Nhãn Huyết/Khí/Nộ/Cường lực… cao `20→23`; tab "Khác" rộng `34→44`; cột xanh/đỏ cạnh ô trang bị: bản 129 đã xoá lời gọi `SelfEquip_UpdateGemContainer()` nên thanh nền tối luôn đè lên; gọi lại hàm này, xanh = ô có đồ, đỏ = ô trống (Game.exe và server 129 không có hệ Vạn Bảo/skill 278, chỉ client x64 của 372dragon có `SplitWearedEquipGem`/`GetGemContainer_Gem`); huy hiệu **Phẩm vị võ học** vẽ lại số `0–20` thay chữ Hán (`tools/secttitle_vh.py` → `axppatch.py apply`) | chờ xem |
 
 **Cách làm cho nhân vật khác:** đổi `charguid`, giữ nguyên thứ tự 0 → 6; bỏ bước 7 cho tới khi giải mã được cột giám định.
+
+---
+
+## Phần VII: So Sánh `Server 36` (`TLBB HJ64 15P`) vs `Server 34` (`HJ 64 Ver3`) (30/11/2026)
+
+Hai bản cùng một nhánh **Hoài Cựu 64-bit LL2.7**, cùng máy ảo CentOS Stream 9 ở `192.168.200.128`; `HJ64 15P` là bản đóng gói **mới hơn** của `HJ 64 Ver3`, giữ nguyên engine/kiến trúc server/bot, chỉ thêm nội dung và đổi cách khởi động.
+
+| Hạng mục | `Server 34` HJ 64 Ver3 | `Server 36` HJ64 15P | Chênh lệch |
+|---|---|---|---|
+| Phái (dữ liệu `XinFa_V1`) | 12 (0–8, 10–12) | **15** (0–8, 10–15) | **+3 phái** (13/14/15) |
+| MaxLv | 150 | 150 | = |
+| `EquipBase` (dòng, client) | 19.959 | **20.505** | **+546 ID** (Thần Khí `1030xxxx` +198, thú cưỡi `1014xxxx` +153, `1012xxxx` +141, `1011xxxx` +36, Trùng Lâu `1041/1042` +18) |
+| Trùng Lâu đỉnh | `Chí Tôn-Trùng Lâu` `Seg=116` (6 món) | **y hệt** (6 món `Seg=116`) | = |
+| Bảng `Data\Config` (client) | 367–376 | 376 | 108 bảng khác nội dung |
+| Server `Public/Config` | 222 bảng | 222 bảng | = |
+| Engine | `Server1` 64-bit + `libNew*.so` + `libFoxScriptEngine.so` | **như vậy** (`/home/tlbb1`) | = |
+| DB / state | MySQL 8 (`tlbbdb_main/_10`, `web`) + Redis | **như vậy** | = |
+| Bot | Python headless, 3 systemd (`botd/-train/-codinh`), TK `pbot*` | **như vậy** + Tool Bot web | = (thêm công cụ cấu hình) |
+| Vào game | launcher `TLBB单机登陆器.exe` proxy `127.0.0.1:21201` | **bảng điều khiển `Chay Game.exe`** 1-click + `VaoGame.bat` nối thẳng Login `:6500` | Đổi launcher Hán → công cụ VN 1-click |
+| Việt hóa | Text hiển thị ~100% VN; bảng kỹ năng/ngọc server + ảnh bản đồ còn Hán | **như vậy** (đo `EquipBase/CommonItem/StrDictionary` đều tên Việt; `SkillData_V1`/`GemInfo`/`ImpactSEData_V1` còn Hán) | = |
+| `Config.axp` client | ~472 MB | ~246 MB | Gói lại nhỏ hơn |
+
+**Kết luận:** `HJ64 15P` = `HJ 64 Ver3` + **3 phái mới (13/14/15)** + **546 ID trang bị** (chủ yếu Thần Khí, thú cưỡi) + **bộ 1-click `Chay Game.exe` + Tool Bot** thay cho launcher Hán. Nền tảng, server, bot, mức Việt hóa và MaxLv 150 giữ nguyên. Chưa xác định tên 3 phái mới và chưa vào game xác nhận.
+
+**Backup đã lưu (30/11/2026):** `Server HJ64 Backup\` — `gs_home_20261130.tar.gz` (384 MB: `/home/tlbb,tlbb1,tlbb1.9,billing,update`), `bot_botd_20261130.tar.gz` (28 MB), 4 dump DB (`tlbbdb_main/_10/web/mysql`), `redis_dump_20261130.rdb`, `sys_20261130.tar.gz` (systemd + script + cấu hình), kèm `SHA256SUMS.txt` + `INFO_20261130.txt`. Dump lúc server đang chạy nên vài phút cuối của nhân vật online có thể chưa vào DB (Redis giữ online).

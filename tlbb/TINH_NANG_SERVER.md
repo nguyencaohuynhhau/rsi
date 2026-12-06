@@ -44,6 +44,8 @@
 | **33** | **KyUCFPT**<br>*(cliend-sever-2007 - FPT Launcher)* | • **10 Phái** *(+Mộ Dung)*<br>• MaxLv: **255**<br>• Config: `92` bảng<br>• UI: `351` cửa sổ | • Script **`Makute7413`** + **`myLua`** + **`Sadlove123`** + **`MyNew`** + thành thị `city0_*` (`ChuanSong`, `LevelUp`, `Research`, `building*`)<br>• Trong `Public/Config` không có bảng Long Văn/Chân Nguyên/HXY/Chiến Lệnh/Thần Khí 9★ (chỉ `DarkExpLevel`) | **Bản FPT Launcher mở 10 phái + `EquipBase` 26.114 dòng (nhiều hơn mọi bản 0.85)**: `Equip point 17 = 1.608`, `18 = 9.001` dòng *(slot ngoại hình/ô mở rộng)*; `(Thần) Trùng Lâu` 12 món `Seg=100`; hệ `city0_*` (thành thị bang hội) kế thừa `STT 01`. Bản server 2021 chạy Ubuntu 18 x64 + MySQL, tài liệu trong `New Text Document.txt`. |
 | **34** | **HJ 64 Ver3**<br>*(Hoài Cựu 64-bit LL2.7 + Bot Python, 2026)* | • **12 Phái** theo dữ liệu *(`XinFa_V1` 0–8 và 10 Mạn Đà, 11 Ác Nhân Cốc, 12 Cô Tô; chưa vào game xác nhận 10–12)*<br>• MaxLv: **150**<br>• Config: `222` bảng server / `367` bảng client<br>• UI: `1.160` cửa sổ | • Cùng bộ bảng hệ thống với `STT 22` (`DWJinJieInfo`, `DianCangAttr`, `LingYuSetEffect`, `NewZhanLingInfo`, `PetEquipFuse`, `PetEquipSuitUp`, `PetLingXing`, `PetSoulExtension`, `KFSBase`, `RideCollection`/`RideCard`/`RideVip`, `QingQiuShop`, `TianJianZhengFengShop`); `Xbw*`, `PVPCar*` chỉ có ở client<br>• 13 script phụ bản sửa cho bot vào không cần nhiệm vụ (`phu_ban_bot.sh`); GM tool `event/GMTools/GMTool*.lua` | **Bot headless Python chạy thật ngoài server**: mỗi bot là một client giả (Python 3.9, `home\botd`) đăng nhập bằng tài khoản `pbot001–400`, 3 dịch vụ systemd (phụ bản + PK / bãi train cố định + lôi đài / bán hàng + đi dạo), ~286 bot online (đo 18/11/2026); addon `049999 BotCosmeticServer.lua` cấp đồ, cấp, dịch chuyển cho bot; MySQL 8 + **Redis** giữ nhân vật online. Thêm 6 món **`Chí Tôn-Trùng Lâu`** (`Seg=116`) so với STT 22. |
 | **35** | **3.72 一键端**<br>*(ChangYou 经典 3.72.0683, server từ mã nguồn C++, 2026)* | • **16 Phái** theo dữ liệu *(`MENPAI_ATTRIBUTE` và `XinFa_V1` 0–8, 10–16; 16 = Côn Lôn; chưa vào game xác nhận)*<br>• MaxLv: **150**<br>• Config: `213` bảng `Public/Config` + bảng riêng `Server/Config` / `1.916` file client (`751` `.packed`)<br>• Lua server: `6.782` file | • Bảng: 13 `XingZhen*` (Tinh Trận), `ZongmenTalent`/`ZongmenEquip_Ext` (Tông Môn, ở `Server/Config`), 14 `Infant*`, `PneumaInfo/Set`, `LongWen*`, 10 `UnderArmour*` (Nội Giáp), `DarkLY*`, `XiuLian*`<br>• Module C++ `GameServer/Server`: `XingZhen` 3.714 dòng, `UnderArmour` 3.882, `Infant` 3.542, `Neidan`, `JueXue`, `AnQi`, `CangPin`, `ShengLing`, `WuHun`, `HuanLing`, `HXY`, `ShenDing`, `SuperWeapon`, `JingTong`, `Diaowen`, `FiveElements`, `Classic` 38.687 dòng | **Bản duy nhất trong danh sách có đủ mã nguồn C++ server và đang chạy trên Linux 64-bit**: sửa được logic gốc thay vì vá nhị phân; `Robot/RobotManager.cpp` (3.314 dòng) tạo nhân vật robot ngay trong `GameServer`, không qua socket; web GM `:18088` + cầu nối GM qua MQTT; dữ liệu trang bị gần trùng VNG `STT 30`. |
+| **36** | **TLBB HJ64 15P**<br>*(Hoài Cựu 64-bit LL2.7 — 15 phái, gói mới của HJ 64 Ver3, 2026)* | • **15 Phái** theo dữ liệu *(`XinFa_V1` 0–8, 10–15; thêm hệ 13/14/15 so với STT 34; chưa xác định tên, chưa vào game xác nhận)*<br>• MaxLv: **150**<br>• Config: `222` bảng server / `376` bảng client<br>• `EquipBase` 20.505 dòng | • **Cùng bộ bảng hệ thống với `STT 22`/`STT 34`** (`DWJinJieInfo`, `DianCangAttr`, `LingYuSetEffect`, `NewZhanLingInfo`, `PetEquipFuse`/`SuitUp`, `PetLingXing`/`SoulExtension`, `KFSBase` Võ Hồn, `RideCollection`/`RideCard`/`RideVip`, `QingQiuShop`, `TianJianZhengFengShop`)<br>• Thêm so với STT 34: 3 hệ phái 13/14/15, `EquipBase` +546 ID (Thần Khí `1030xxxx`, thú cưỡi `1014xxxx`…) | **Bản đóng gói mới của `STT 34` + bộ 1-click `Chay Game.exe` & Tool Bot web**: cùng bot headless Python 3 dịch vụ systemd (`botd`/`botd-train`/`botd-codinh`, TK `pbot*`), MySQL 8 + **Redis** giữ online, billing Go; thêm **3 phái (13/14/15)** và **546 ID trang bị** (Thần Khí, thú cưỡi) so với Ver3; giữ 6 món **`Chí Tôn-Trùng Lâu`** `Seg=116`. Khởi động bằng bảng điều khiển VN thay launcher Hán. |
+| **37** | **tlbb_lee_c++**<br>*(HJ 15p — server C++17 viết lại từ dịch ngược, 2026)* | • **15 Phái** theo dữ liệu *(`XinFa_V1` 0–8, 10–15)*<br>• MaxLv: **150** *(`PlayerExpLevel`)*<br>• Config: `208` bảng `Public/Config`<br>• Lua server: `5.257` file, `4.263` file `Public/Scene`<br>• `EquipBase` 20.186 dòng | • Đủ hệ thống Hoài Cựu 15p, mỗi phần có module C++ riêng trong `src/gs`: chiến đấu (`combat` 35.527 dòng, 42 loại logic kỹ năng), thú cưng (`pet` 14.863: nhập hồn, phối giống, hợp thể, kho thú), nhân vật (`player` 28.375), xã hội (`social` 12.935: đội, bang/liên minh, bạn bè, hôn nhân, sư đồ, kết bái, thư), vật phẩm (`item` 10.888), đấu giá, ngoại trang/phụ kiện (`ornaments`, 86 món), thú bay (`flymount`), Lua (`lua` 46.275 dòng)<br>• M8 thương mại: cửa hàng NPC/KNB, sạp (cả thú), giao dịch, cửa hàng người chơi, ký gửi, đấu giá<br>• M9: phó bản, hoạt động, thành thị, bang chiến, bảng xếp hạng, Phượng Hoàng Bình Nguyên | **Bản duy nhất có toàn bộ server viết lại bằng C++ sạch (không còn binary gốc, không `Serverhook.so`)**, đo được độ phủ từng hàm so với server gốc, kèm bộ test golden/census/ASan-UBSan, công cụ bot GUI (`tools/bots_gui`), bộ soak trên VPS; sửa lỗi gốc (nhân đôi đồ khi nhặt, `RandGen` âm, ký gửi mất hàng khi khởi động lại, ngân phiếu KNB làm sập GS…); cho phép bày bán (gốc khoá; `TLBB_GS_STALL_MODE=orig` để khoá lại). Hệ **Tu Tiên Cảnh Giới** 11 cảnh tự làm. |
 
 ---
 
@@ -90,6 +92,7 @@
 | **33** | `KyUCFPT` | **10** | ❓ | ❌ | ❓ | ❌ | ❓ | ❓ | ❌ | ❓ | ❌ | ❓ | ❓ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | **34** | `HJ 64 Ver3` | **12** *(dữ liệu)* | ❌ | ✅ | ⭐ *(DWJinJie)* | ❌ | ❌ | ❌ | ❌ | ❌ | ⭐ *(KFS+LingYu)* | ✅ *(ShenBing)* | ⭐ *(Dung hợp)* | ⭐ | ⭐ *(NewZhanLing)* | ⭐ *(DianCang)* | ❌ | ⭐ *(Bot Python headless)* |
 | **35** | `3.72 一键端` | **16** *(dữ liệu)* | ✅ | ✅ | ✅ *(Diaowen)* | ✅ | ✅ *(JingTong)* | ✅ *(ShenDing)* | ✅ *(HXY)* | ✅ | ❓ | ✅ *(SuperWeapon)* | ❓ | ✅ *(Exterior)* | ❓ | ❓ | ✅ *(XingZhen, Zongmen)* | ✅ *(Robot C++ trong server)* |
+| **36** | `TLBB HJ64 15P` | **15** *(dữ liệu)* | ❌ | ✅ | ⭐ *(DWJinJie)* | ❌ | ❌ | ❌ | ❌ | ❌ | ⭐ *(KFS+LingYu)* | ✅ *(ShenBing)* | ⭐ *(Dung hợp)* | ⭐ | ⭐ *(NewZhanLing)* | ⭐ *(DianCang)* | ❌ | ⭐ *(Bot Python headless)* |
 
 ---
 
@@ -182,6 +185,8 @@
 | **33** | **KyUCFPT**<br>*(2014–2021 - FPT Launcher)* | **Tổng 12 ID (1 bậc):**<br>• `12` **`(Thần) Trùng Lâu`** (`10310231..242`, `Seg=100`) | **Cả 12 ô trang bị** *(12 ID liên tiếp, mỗi ID một vị trí)* | **Chuẩn 9 dòng `Seg=100` (Lv50):** `HP +12.520, MP +6.441, …` *(= chuẩn FPT/VNG)*; không có bản `Chân`/`Phản·Triệu·Quy`. | **Không kích Set ẩn** (không có `SetID` trên các ID này). |
 | **34** | **HJ 64 Ver3**<br>*(2026 - Hoài Cựu 64-bit LL2.7)* | **Tổng 22 ID (6 vị trí, 3 bậc):**<br>• `9` Thường (`10413102..10423026`, có ID trùng tên)<br>• `7` **`Chân-Trùng Lâu`** (`10413104/105, 10415056, 10420089, 10421089, 10422149, 10423025`)<br>• `6` **`Chí Tôn-Trùng Lâu`** (`10413106, 10415059, 10420094, 10421091, 10422157, 10423066` — mới so với STT 22) | **6 vị trí:**<br>`Giáp, Kiên, Liên, Đái, Giới, Ngọc` | **9 dòng, Lv50, 9★ (cột `起始数值段` của `EquipBase`):**<br>• Thường `Seg=100`: HP `+12.520`, CX `+1.230`, Né `+410`, Hội `+10`<br>• Chân `Seg=108`: HP `+13.484`, CX `+1.326`, Né `+442`, Hội `+11`<br>• Chí Tôn `Seg=116`: HP `+14.448`, CX `+1.422`, Né `+474`, Hội `+13` | `ItemSegValue`/`EquipSetAttr` trùng md5 STT 22; hiệu ứng Set/Impact của bậc Chí Tôn **chưa kiểm**. |
 | **35** | **3.72 一键端**<br>*(2026 - ChangYou 经典 3.72)* | **Tổng 41 ID (2 bậc):**<br>• `22` Thường<br>• `19` **`真·重楼` (Chân·Trùng Lâu)** | **10 vị trí** *(`Equip point` 1–7, 12, 14, 15)* | **Như VNG `STT 30`:** `Seg=100` cùng số (`HP +12.520, MP +6.441, CX +1.230, Né +410`); 20 món của bảng build Server 30 đều có, chỉ khác cột 19 | Set `182 重楼天殇`, `207 重楼天佑`; Set 183/208 là `海外新程`/`寒梅` như VNG. Impact **chưa kiểm**. |
+| **36** | **TLBB HJ64 15P**<br>*(2026 - Hoài Cựu 64-bit LL2.7, 15 phái)* | **Như `STT 34`:** 3 bậc (Thường / `Chân-Trùng Lâu` / **`Chí Tôn-Trùng Lâu`** `Seg=116`), 6 món Chí Tôn `10413106, 10415059, 10420094, 10421091, 10422157, 10423066` | **6 vị trí:**<br>`Giáp, Kiên, Liên, Đái, Giới, Ngọc` | **Như `STT 34`** (`EquipBase` dải Trùng Lâu không đổi): Chí Tôn `Seg=116` HP `+14.448`, CX `+1.422`, Né `+474`, Hội `+13` | Phần Trùng Lâu giống hệt STT 34; 15P chỉ thêm ID ngoài dải Trùng Lâu (Thần Khí, thú cưỡi). Set/Impact Chí Tôn **chưa kiểm**. |
+| **37** | **tlbb_lee_c++**<br>*(2026 - HJ 15p C++17)* | **28 ID:** Thường (`Trọng/Trùng Lâu Giáp/Kiên/Liên/Giới/Ngọc/Đai`) + `Chân - Trọng Lâu` (`10413104, 10415056, 10420089, 10422149, 10423025`, `10553103..113`) + **`Chân-Trùng Lâu Uyển/Thủ/Ngoa/Khôi`** (`10553114..118`, cấp 100); **không có** bậc `Chí Tôn-Trùng Lâu` `Seg=116` như `STT 34/36` | **10 vị trí:**<br>`Giáp, Kiên, Liên, Đai, Giới, Ngọc, Uyển, Thủ, Ngoa, Khôi` | chưa đo chỉ số từng dòng | Set `182` trên `10553100..102`; dải Trùng Lâu giống nhánh 3.72 (`STT 19/20`) hơn là `STT 36`. |
 
 ---
 
@@ -389,3 +394,224 @@ Hạng mục 2, 16, 19 chỉ dò bằng vật phẩm đánh dấu (Tử Vi Linh 
 Các bảng của `tlbb129` giống hệt VNG ở mọi dòng chung: `KFSBase` 4/4, `KFSAttrEx` 160/160, `FiveElementsValue` 100/100, `MartialLevel` 150/150, `XingZhen` 98/98, `XingZhen_Level` 5.390/5.390, `ZhenFaAttr` 20/20, `DarkExpLevel` 150/150, `GemCarve` 72/72, `EquipUpstage` 26/26. Gần giống: `PetLingXing` 22.472/22.499, `PneumaInfo` 1.881/2.052, `DiaowenInfo` 1.387/1.440 (VNG có 1.770 dòng), `EquipSetAttr` 180/197.
 
 **Giới hạn của phép đo.** Chỉ so bảng dữ liệu, chưa chạy thử trong game bản nào. Có bảng không có nghĩa hệ thống chạy được (cần cả script và file chạy server). Bảng chỉ có ở client VNG (`MartialAttr`, `XueWeiBook`…) phải thay bằng bảng tương đương phía server, nên có thể sót. Tìm theo tên chỉ chạy với tên tiếng Việt; bản tiếng Trung chỉ khớp được theo ID.
+
+### 5.6. Cập Nhật 24/11/2026: So Sánh `tlbb372` (35) vs `tlbb129` (20) vs `TLBBV2` (31) vs `TLBB PB14P2024` (21), Lấy VNG (`STT 30`) Làm Chuẩn
+
+> **Cách đo:** một script đọc thư mục server của cả 4 bản (`Public/Config` + `Server/Config`, Lua trong `Public/Data/Script`) và so với bảng VNG 3.71.5720 đã giải mã (`TanThienLong\ttl-server\tools\data\decoded\Config`, 679 bảng). Số dòng = dòng bắt đầu bằng số (bỏ tiêu đề), nên có thể lệch vài dòng so với 5.1/5.5. Phái, Việt hoá, file chạy lấy từ `DANH_SACH_SERVER_TLBB.md` (không đo lại). "Hệ thống" = có bảng server của hệ thống đó; có bảng chưa chắc hệ thống chạy.
+
+Đường dẫn server: `35` `E:\games\tlbb_draft\tlbb372\3.72\GameServer\home\tlbb` · `20` `E:\games\tlbb_draft\tlbb129\tlbb` · `31` `E:\games\TLBB\Client - SV 16phai1\TLBBV2\Server\tlbb` · `21` `E:\games\TLBB\TLBB PB14P2024\tlbb`.
+
+#### 5.6.1. Số liệu tổng thể
+
+| Tiêu chí | **35 `tlbb372`** (3.72 一键端) | **20 `tlbb129`** | **31 `TLBBV2`** | **21 `PB14P2024`** | *VNG `STT 30` (chuẩn)* |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| Nền | ChangYou 3.72.0683 经典 | ChangYou 3.72 (0.05.3336) | Mạn Đà 16 phái (lõi `XYJ`) | 14 phái 2024 (lõi `XYJ`) | VNG 3.71.5720 |
+| Phái | **16** theo dữ liệu (chưa vào game xác nhận) | 11 | **16** | 14 | 15 |
+| MaxLv | 150 | – | **255** | – | – |
+| Bảng Config (đo) | 244 | **260** | 215 | 250 | 679 (client) |
+| `EquipBase` (đo) | **24.989** | 19.876 | 12.891 | 21.713 | 24.474 |
+| `CommonItem` (đo) | **20.850** | 12.765 | 15.201 | 16.345 | 20.066 |
+| `SkillTemplate` (đo) | **4.702** | 2.105 | 2.007 | 1.833 | 4.441 |
+| `MonsterAttrExTable` (đo) | **29.443** | 27.268 | 16.579 | 21.243 | 28.415 |
+| Lua server (đo) | **6.782** | 5.199 | 5.346 | 5.705 | – |
+| ID `EquipBase` trùng VNG | **24.063 / 24.474 (98%)** | 19.615 (80%) | 12.082 (49%) | 15.080 (62%) | – |
+| ID `CommonItem` trùng VNG | **19.303 / 20.066 (96%)** | 9.674 (48%) | 11.018 (55%) | 11.813 (59%) | – |
+| Dòng `ItemSegValue` giống hệt VNG | **615 / 624** | 554 / 624 | 598 / 624 | 598 / 624 | – |
+| Seg 100 (dòng Trùng Lâu) giống VNG | **Có** | Không (Né 488, Hội 45…) | Không | Không | – |
+| Server | **ELF 64-bit build từ mã nguồn C++ có sẵn** (~422.000 dòng, CMake) | ELF 64-bit 462 MB, đã strip + hook `Serverhook.so` | ELF 32-bit 427 MB, đã strip | ELF 32-bit 427 MB, còn tên hàm | không có |
+| Client | x86 + **x64**, build 09/11/2026, 22 GB | x86, build 12/2022 | x86 (exe 2009, gỡ vỏ) + `EasyHook` | x86 (exe 2009, 2 lớp vỏ) | x86 3.71.5720 |
+| Việt hoá | **Tiếng Trung** (client, bảng, 6.782 Lua) | Server Config 77,6%, Lua 99,7%, client 95%; ảnh đang vá | Client 98–99%, server Config 65,2%, Lua 90,8% | Client & ảnh 100%, **server 0,1% / Lua 5,2%** | Tiếng Việt chuẩn |
+| Hạ tầng dev | VM VMware cục bộ `192.168.200.128`, systemd `tlbb.target`, web GM `:18088/gm`, robot C++ trong server | Repo git riêng, VM trên hieu-pc, GM tool, công cụ vá ảnh | Repo git, VM `.99`, `quick-restart.sh`, GM tool trong game | Chỉ có tar server + client | – |
+| Tình trạng đã biết | Đang chạy; port liên tục 08–11/2026 (nhiều bản `GameServer.before-f0xx`) | Đã chơi và sửa lỗi nhiều đợt; VM đang tắt | Đã chạy; còn 116 dòng `Script.dat` trỏ file Lua không tồn tại | Chưa chạy thử | – |
+
+#### 5.6.2. Hệ thống có bảng server
+
+| Hệ thống | 35 | 20 | 31 | 21 |
+| :--- | :---: | :---: | :---: | :---: |
+| Tinh Trận (`XingZhen`) | ✅ | ✅ | · | ✅ |
+| Danh Sĩ (`XingZhen_YingXiong`) | ✅ | · | · | · |
+| Tông Môn (`Zongmen*`) | ✅ | ✅ | · | · |
+| Chân Nguyên (`PneumaInfo`) | ✅ | ✅ | ✅ | ✅ |
+| Võ Ý (`MartialLevel`) | ✅ | ✅ | ✅ | ✅ |
+| Tinh Thông | ✅ | ✅ | · | · |
+| Long Văn (`LongWenBase`) | ✅ | ✅ | · | · |
+| Con (`Infant*`) | ✅ | ✅ | · | · |
+| Điêu Văn (`Diaowen*`) | ✅ | ✅ | · | · |
+| Võ Hồn (`KFSBase`) | ✅ | ✅ | · | · |
+| Hào Hiệp Ấn (`HXYBase`) | ✅ | · | ✅ | ✅ |
+| Thần khí thái cổ (`SuperWeapon9*`) | ✅ | · | ✅ | ✅ |
+| Ám khí (`DarkExp*`) | ✅ | ✅ | ✅ | ✅ |
+| Ngũ Hành Bảo Giám (`FiveElements*`) | ✅ | ✅ | ✅ | ✅ |
+| Linh tính trân thú (`PetLingXing`) | ✅ | ✅ | · | · |
+| Nội Giáp | ✅ | ✅ | · | ✅ |
+| Trận pháp (`ZhenFa*`) | · | ✅ | · | · |
+| **Tổng (17 hệ thống)** | **16** | **14** | **6** | **8** |
+
+Không dò được: Thần Đỉnh, Lệnh bài, Kinh mạch theo tên bảng (cả 4 bản đều không có bảng tên `ShenDing*`, `RLBase`, `XueWei*`). Các hệ thống này có thể nằm trong bảng khác tên hoặc trong mã server.
+
+#### 5.6.3. Nhận định
+
+1. **Gần VNG nhất và nhiều nội dung nhất là `35 tlbb372`.**
+   - 98% ID trang bị, 96% ID vật phẩm, 615/624 dòng Seg giống VNG; Seg 100 giống hệt.
+   - Nhiều skill, quái, Lua nhất; có bảng cho 16/17 hệ thống, gồm cả Danh Sĩ mà ba bản kia không có.
+   - Là bản **duy nhất có mã nguồn server C++** (xem [DANH_GIA_372DRAGON_CHO_TLBB372.md](DANH_GIA_372DRAGON_CHO_TLBB372.md) §5), nên sửa lỗi tận gốc được thay vì vá file chạy.
+   - Điểm yếu lớn: **chưa Việt hoá** (client, bảng và Lua đều tiếng Trung). Nhưng vì ID trùng VNG tới 96–98%, có thể lấy chữ từ bảng VNG `STT 30` ghép theo ID dòng. Phần Lua (6.782 file) và ảnh vẫn phải dịch.
+2. **`20 tlbb129` là bản chơi được bằng tiếng Việt sớm nhất** trong nhánh 3.72: 14/17 hệ thống, Lua gần như đã Việt hoá, đã chơi và sửa lỗi nhiều đợt. Nhưng server đã strip (không có mã nguồn), dữ liệu lệch VNG nhiều hơn (Seg 100, 52% ID vật phẩm không có ở VNG) và ít skill hơn `35` một nửa.
+3. **`31 TLBBV2` mạnh ở số phái (16) và MaxLv 255, Việt hoá khá**, nhưng chỉ 6/17 hệ thống, thiếu toàn bộ nhóm 3.72 (Tinh Trận, Tông Môn, Long Văn, Con, Điêu Văn…). Server 32-bit, đã strip.
+4. **`21 PB14P2024` đứng giữa** (8/17 hệ thống, 14 phái), client và ảnh đã Việt hoá 100% nhưng server gần như tiếng Trung, chưa từng chạy thử. Không có lý do chọn bản này thay `31` hay `20`.
+5. **Khuyến nghị:**
+   - Muốn nền lâu dài, sát bản thương mại, sửa được tận gốc → **`35 tlbb372`**. Việc đầu tiên là Việt hoá bảng bằng dữ liệu VNG theo ID, rồi tới Lua.
+   - Muốn có server tiếng Việt chạy ngay → **`20 tlbb129`**.
+   - TTL (`STT 30` client trên server Skynet) đã lấy `35` làm tài liệu đặc tả (`TanThienLong\ttl-server\tools\reference\cy372_server`), nên công sức đọc `35` dùng được cho cả hai hướng.
+
+**Chưa kiểm:**
+- Chưa vào game ở `35` để xác nhận 16 phái và từng hệ thống chạy được.
+- Chưa đo % Việt hoá của `35` theo từng bảng.
+- Chưa chạy thử `21`.
+- Phép so từng dòng `XingZhen.txt` với VNG cho 0 dòng trùng ở cả ba bản có bảng này. Nhiều khả năng do bảng giải mã từ client lệch cột so với bảng server, nên không dùng số đó.
+
+### 5.7. Cập Nhật 25/11/2026: `tlbb372` (35) Đã Thành Bản Phát Triển
+
+Sau mục 5.6, `35` được dựng thành bản dev giống `20 tlbb129`:
+
+| Việc | Kết quả |
+|---|---|
+| Thư mục | `E:\games\tlbb_draft\tlbb372\3.72` (đổi tên từ `3.72一键端`: client không chạy được từ đường dẫn chữ Hán, `ccore.dat Error=21`) |
+| Repo | git cục bộ; `GameServer\home` = `/home` của VM, là source of truth; lúc nhập repo khớp VM 0 file khác |
+| Server | VM CentOS Stream 9 `192.168.200.128` đặt trên hieu-pc, ra ngoài qua Tailscale `100.126.155.0` (cổng 1440, 1450, 18088); `ServerInfo.ini` `IP0=100.126.155.0` |
+| Deploy | `tools\deploy.py status / deploy --yes / pull / restart [full]`: so md5 file git theo dõi, sao lưu bản cũ, build C++ trong VM khi sửa mã nguồn, khởi động lại qua systemd (`quick-restart.sh` ~10 s) |
+| Client | `Patch\LoginServer.txt` trỏ hieu-pc; `AutoLogin.cmd` + `tools\patch_autologin.py` (vá `Interface.axp`: LogOn, SelectServer, SelectRole, FangChenMi). **Đã vào game** bằng nhân vật `123456` cấp 119 ở Tô Châu; tắt game rồi vào lại ngay không phải chờ (WorldServer giữ sẵn dữ liệu nhân vật vừa rời, trạng thái `US_HOLDUSERDATA`) |
+| MySQL | `wait_timeout` tăng lên 1 năm (tránh lỗi 303 như tlbb129 từng gặp) |
+| Việt hoá | Chuẩn bị: chép bộ công cụ tlbb129 vào `tools\vh129`, kế hoạch ở `docs\HUONG_DAN_VIET_HOA_372.md` |
+
+Khuyến nghị ở 5.6.3 giữ nguyên: nền lâu dài sát bản thương mại → `35`; cần server tiếng Việt chạy ngay → `20`. So sánh chi tiết hai bản ở mục 6.
+
+## 6. So Sánh Chi Tiết `tlbb129` (20) và `tlbb372` (35) (25/11/2026)
+
+> **Nguồn:** repo `E:\games\tlbb_draft\tlbb129` (`docs\HUONG_DAN_SU_DUNG.md`, `docs\DIEM_CAN_CAI_THIEN.md`, `docs\KET_NOI_QUA_TAILSCALE.md`) và `E:\games\tlbb_draft\tlbb372\3.72` (`docs\*`); §5.6 của file này; đo thêm 25/11 bằng script đếm dòng bảng (dòng bắt đầu bằng số) trên `tlbb\Public\Config` + `tlbb\Server\Config` của hai bản. `35` đã vào game một nhân vật; `20` không chạy lại hôm nay (VM tắt), số liệu vận hành của `20` lấy từ tài liệu của nó.
+
+### 6.1. Nền và mã nguồn
+
+| | `20` tlbb129 | `35` tlbb372 |
+|---|---|---|
+| Phiên bản | ChangYou 3.72 (0.05.3336), client build 12/2022 | ChangYou 3.72.0683 经典 ("9509"), client build 09/11/2026 |
+| Client | x86, D3D9; `Data\Config`, `Data\Interface` để rời | x86 + x64 (`Bin64`); bảng `.packed` trong `Config.axp` (751 bảng), Lua trong `Interface.axp` |
+| Mã nguồn server | **Không**: `Server` ELF 64-bit đã strip (khoảng 500 MB file chạy), sửa lõi chỉ qua `Serverhook.so` (`LD_PRELOAD`) | **Có**: 5 server C++ (~422.000 dòng, CMake), build trong VM; file chạy ~11 MB |
+| Số tiến trình | Server, World, Login, ShareMemory, billing riêng (`/home/billing`) | GameServer, WorldServer, LoginServer, ShareMemory, BillingServer, đều từ mã nguồn |
+| Khởi động | `run.sh` / `stop.sh` (phải `setsid nohup`) | systemd `tlbb.target`, tự chạy khi bật VM |
+| Đăng nhập | Billing kiểm tài khoản trong `web.account` (lỗi 108 khi lệch đuôi `@game.sohu.com`) | Billing **không kiểm mật khẩu**; tài khoản dạng `<tên>@changyou.com` |
+| Cổng qua hieu-pc | 7385 (login) / 3732 (game) | 1440 / 1450, web GM 18088 |
+| GM | GM Tool `TlbbGmTool.exe` (sửa DB), lệnh GM trong game theo ảnh hướng dẫn | Trang web GM `:18088/gm` (phát đồ/tiền, khoá tài khoản, Thương Thành, online, khởi động lại) qua hàng đợi `GMCmd` |
+| Bot | Không | Robot C++ trong GameServer (F276) |
+
+### 6.2. Dữ liệu (số dòng bảng server)
+
+| Bảng | `20` | `35` | VNG 5720 (§5.6) |
+|---|---|---|---|
+| `EquipBase` | 19.876 | **24.989** | 24.474 |
+| `CommonItem` | 12.765 | **20.850** | 20.066 |
+| `SkillTemplate_V1` | 2.105 | **4.702** | 4.441 |
+| `SkillData_V1` | 14.762 | **20.733** | |
+| `XinFa_V1` | 120 | **128** | |
+| `MonsterAttrExTable` | 27.268 | **29.443** | 28.415 |
+| `PetAttrTable` | 8.341 | **8.592** | |
+| `ItemCompound` | 1.133 | **1.532** | |
+| `GemInfo` | 1.183 | **1.207** | |
+| `CharTitleNew` | 939 | **1.198** | |
+| `ImpactSEData_V1` | 2.662 | **9.550** | |
+| `StandardImpact` | **23.520** | 20.820 | |
+| `ShopTable` | 258 | **420** | |
+| Số file `Public\Config` / `Server\Config` | 202 / 87 | 213 / 89 | |
+| Lua server | 5.199 | **6.781** | |
+| `Script.dat` trỏ file thiếu | 109 / 5.239 | 152 / 6.244 | |
+| Lua chưa đăng ký | 68 | 746 | |
+| `AllowableScriptFunc` | 513 dòng, **đầy** (~512): thêm hàm phải thay dòng cũ | Không có file `AllowableScriptFunc.txt`; `AllowableScriptFuncEx.txt` 2.242 dòng, đọc vào `std::set` (`CGExecuteScriptHandler.cpp`), **không có trần dòng** |
+| Số phái | 11 | 16 (theo dữ liệu) |
+| Hệ thống có bảng (17 hệ, §5.6.2) | 14 (có Trận pháp `ZhenFa`, thiếu Danh Sĩ, Hào Hiệp Ấn, Thần khí thái cổ) | 16 (thiếu Trận pháp) |
+| Trùng ID với VNG | `EquipBase` 80%, `CommonItem` 48%; Seg 100 khác VNG | `EquipBase` 98%, `CommonItem` 96%; Seg 100 giống VNG |
+| 24 hạng mục bộ đồ zFatherOld (§5.5) | **20** | Chưa đo |
+
+Gần như mọi bảng của `35` lớn hơn và sát VNG hơn. `20` có vài thứ riêng: Trận pháp, họ Trùng Lâu riêng `10553100..113`, 6 món VNG thêm tay ngày 20/11 (chưa có hiệu ứng), dòng thần khí qua `Serverhook.so` + `SuperWeaponSX.txt`.
+
+### 6.3. Việt hoá
+
+| Phần | `20` | `35` |
+|---|---|---|
+| Bảng client hiển thị | 0 ô còn chữ Hán (`vhbatch.py check`) | Tiếng Trung |
+| `StrDictionary`, Lua/XML giao diện | 0 còn chữ Hán (30 chuỗi `KEEP`) | Tiếng Trung |
+| Bảng server hiển thị, Lua server | 0 còn chữ Hán (dịch máy theo lô, chưa đọc lại bằng người) | Tiếng Trung |
+| Ảnh | 2.426 ảnh trong `vh_textures`, còn 1.337 vùng chữ trong `vh_image` | Tiếng Trung |
+| Mã hoá | `System_CodePage=1258`, bảng/Lua mã một byte (VISCII), phông RobotoCondensed | Chưa đặt CodePage; Lua giao diện còn nhánh `"1258"` nên exe có đường chạy cho bản Việt (chưa thử) |
+| Công cụ | `tools\vhqueue.py`, `vhbatch.py`, `uifit.py`, `axppatch.py`, bộ nhớ dịch `vh_tm.tsv` | Chép nguyên bộ của `20` vào `tools\vh129` (25/11), còn phải đổi đường dẫn và thêm bước giải/đóng `.packed` |
+
+`35` có lối tắt mà `20` không có: ID bảng trùng VNG 96–98%, nên phần bảng lấy tên Việt từ bảng VNG đã giải mã theo ID, thay vì dịch. Lua giao diện cùng họ 3.71 với client VNG, ghép theo file được phần lớn.
+
+### 6.4. Vận hành và quy trình dev
+
+| | `20` | `35` |
+|---|---|---|
+| Repo | git, đẩy GitHub riêng, ~764 MB pack | git cục bộ (chưa có remote), 18.780 file khi nhập |
+| Đưa code lên VM | Chép tay từng file (`deploy.py` cũ nối thẳng `.128`, không qua hieu-pc) | `tools\deploy.py`: so md5 toàn bộ file theo dõi, sao lưu, build C++, khởi động lại; dry-run mặc định |
+| Khởi động lại nhanh | `quick-restart.sh` (~1 phút; chờ sai cổng 3731) | `quick-restart.sh` (~10 s, chờ cổng 1450) |
+| Tự đăng nhập | `AutoLogin.cmd` + `safepw_patch.py` (vá `UI_CEGUI.dll` để Lua điền ô mật khẩu) | `AutoLogin.cmd` + `patch_autologin.py` (vá Lua trong `Interface.axp`; không cần mật khẩu) |
+| Vào lại sau khi tắt game | Có lúc phải chờ server nhả nhân vật | Vào lại ngay (World giữ sẵn dữ liệu nhân vật vừa rời, đã thử) |
+| Lỗi 303 qua đêm | Đã sửa 11/11 (`wait_timeout`) | Đã sửa 25/11 (cùng cách) |
+| Lỗi đã biết | Xoá đồ bằng GM không lưu (`clear_bag.sh` lách); truyền tống Lạc Dương lỗi sau `quick-restart` | `GetActivityParam` nil mỗi 10 giây trong `luaerror.log`; đĩa VM 83% |
+| Tài liệu | 4 tài liệu `docs\` + 97 bài hướng dẫn + ảnh GM | 4 tài liệu `docs\` (cùng bộ khung), hướng dẫn robot và web GM; phân tích mã nguồn ở `TanThienLong\ttl-server\tools\reference\cy372_server` |
+
+### 6.5. Kết luận
+
+| Mục tiêu | Chọn | Lý do |
+|---|---|---|
+| Có server tiếng Việt chơi được ngay | `20` | Đã Việt hoá gần hết, đã chơi và sửa lỗi nhiều đợt, 20/24 hạng mục đồ zFatherOld |
+| Nền phát triển lâu dài nhánh 3.72 | **`35`** | Có mã nguồn server (sửa tận gốc, danh sách hàm script không có trần dòng, không phải dựa `Serverhook.so`), dữ liệu lớn hơn và sát VNG, 16 phái, quy trình deploy tốt hơn |
+| Giữ `20` để làm gì khi đã chọn `35` | Nguồn bản dịch | Bộ nhớ dịch, ảnh đã Việt hoá, danh sách `KEEP`, kinh nghiệm phông/CodePage 1258 |
+
+**Chưa kiểm:**
+- Chưa thử từng hệ thống, từng phái của `35` trong game; mới vào một nhân vật.
+- Chưa thử bật `System_CodePage=1258` trên client `35`.
+- Chưa build C++ lần nào qua `deploy.py`.
+- Số dòng bảng đếm theo dòng bắt đầu bằng số; bảng có dòng chú thích kiểu khác có thể lệch vài dòng.
+- Chưa đo hạng mục đồ zFatherOld cho `35`.
+
+---
+
+## 7. So Sánh `STT 36` (`TLBB HJ64 15P`) vs `STT 34` (`HJ 64 Ver3`) (30/11/2026)
+
+Cùng nhánh **Hoài Cựu 64-bit LL2.7**, cùng máy ảo CentOS Stream 9 ở `192.168.200.128`; `HJ64 15P` là bản **đóng gói mới hơn** của `HJ 64 Ver3`.
+
+| Tính năng / chỉ số | `STT 34` HJ 64 Ver3 | `STT 36` HJ64 15P |
+|---|---|---|
+| Số phái (dữ liệu) | 12 (0–8, 10–12) | **15** (0–8, 10–15) — **+3 hệ 13/14/15** |
+| MaxLv | 150 | 150 |
+| Bộ bảng hệ thống (DWJinJie, DianCang, LingYu, NewZhanLing, Pet*, KFS/Võ Hồn, Ride*…) | ✅ | ✅ (y hệt) |
+| `EquipBase` | 19.959 dòng | **20.505** (+546 ID: Thần Khí `1030xxxx`, thú cưỡi `1014xxxx`, Trùng Lâu…) |
+| Trùng Lâu | Chí Tôn `Seg=116` (6 món) | **y hệt** |
+| Bot | Python headless, 3 systemd, TK `pbot*` | **y hệt** + Tool Bot web |
+| Server stack | MySQL 8 + Redis, billing Go | **y hệt** |
+| Việt hóa | Text ~100% VN; kỹ năng/ngọc server + ảnh bản đồ còn Hán | **y hệt** |
+| Khởi động | launcher Hán `TLBB单机登陆器.exe` | **`Chay Game.exe`** 1-click (VN) |
+
+**Kết luận:** `HJ64 15P` = `HJ 64 Ver3` + 3 phái (13/14/15) + 546 ID trang bị (chủ yếu Thần Khí, thú cưỡi) + bộ điều khiển 1-click VN. Mọi tính năng hệ thống, bot, server, mức Việt hóa và MaxLv 150 giữ nguyên. Chưa xác định tên 3 phái mới, chưa vào game xác nhận.
+
+**Backup 30/11/2026:** `TLBB HJ64 15P\Server HJ64 Backup\` — gs (`/home`), bot (`/home/botd`), 4 dump DB, redis `dump.rdb`, cấu hình hệ thống, kèm `SHA256SUMS.txt` + `INFO`.
+
+---
+
+## 8. `STT 37` (`tlbb_lee_c++`) — Server HJ 15p Viết Lại Bằng C++17 (06/12/2026)
+
+> ⚠️ **LƯU Ý ĐẶC BIỆT — NGUỒN RẤT QUÝ:** `STT 37` là **mã nguồn C++17 viết lại toàn bộ server** (GameServer + World + Login + ShareMemory + billing Go), không phải bản vá nhị phân. Khi đụng tới phải **phân tích kỹ**: đọc `docs/PROJECT_STATUS.md`, `docs/M10_NGHIEM_THU.md`, `analysis/server/*` (nếu có) trước khi sửa; không xoá/ghi đè bản gốc `E:\games\tlbb_lee_c++\*.tar.gz`; mọi thay đổi làm trên bản sao. Chú ý 4 thư mục bị đổi tên khi giải nén trên Windows (`src/login~case2`, `src/world~case2`, `src/Common~case2`, `src/ShareMemory~case2`): build phải giải nén lại trên Linux hoặc đổi tên về gốc.
+
+| Tính năng / chỉ số | `STT 36` HJ64 15P | `STT 37` tlbb_lee_c++ |
+|---|---|---|
+| Server | binary gốc `Server1` + `libNew*.so` | **mã nguồn C++17 tự viết** (~250.000 dòng), build ra `srcbin/*` |
+| Client | x64, 2024-10 | **x86** `Game.exe` 2022-12-29 + `VERSION.dll` |
+| Phái (dữ liệu) | 15 (0–8, 10–15) | 15 (0–8, 10–15) |
+| MaxLv | 150 | 150 |
+| `EquipBase` | 20.505 | 20.186 (chung 16.718 ID; riêng 3.398, nhiều nhất `1012xxxx`, `1014xxxx`, `1030xxxx`) |
+| Trùng Lâu đỉnh | `Chí Tôn` `Seg=116` (6 món) | `Chân-Trùng Lâu` 10 vị trí, không có Chí Tôn |
+| Bot | Python headless 3 systemd | Bot GUI C# (`tools/bots_gui`), robot test trong harness |
+| Kiểm thử | không có | golden 0 diff, census, sandbox, ASan/UBSan, soak VPS |
+| Việt hóa | text ~100%, server kỹ năng/ngọc còn Hán | **~99% VISCII cả server** (`SkillData_V1` 100%) |
+
+**Kết luận:** cùng nội dung 15 phái với `STT 36` nhưng là bản duy nhất có **nguồn C++ của toàn bộ server**. Dùng làm tài liệu tham chiếu logic gốc (từng hàm có trích dẫn decompile) khi sửa các bản khác; muốn dùng làm nền chạy thì còn phải hoàn tất M10b và thử bằng client thật.
